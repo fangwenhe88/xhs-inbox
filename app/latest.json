@@ -10,7 +10,7 @@
     "优化：数字版权限制期旧提醒自动清理，解禁后的 8 篇已提前排好到点提醒",
     "优化：首页显示到点提醒就绪状态与下一个提醒时间；同步、开机、改时间后自动重排提醒"
   ],
-  "sizeBytes": 1960153,
-  "sha256": "fb75bf89414f667f213b8cd4ddf5c8bcb0bad119f0b8fce836c43c1b24d73e9d",
+  "sizeBytes": 1960152,
+  "sha256": "1e7cabb042038c9ac43ec406807c2b603d01968b1fbdc2a4d0f118fe2e49083f",
   "mandatory": false
 }
