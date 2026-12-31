@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "feedId": "xhs-inbox",
   "title": "发布盒 · 小红书手动发布内容源",
-  "updatedAt": "2026-12-31T17:57:01+08:00",
+  "updatedAt": "2026-12-31T18:40:00+08:00",
   "baseUrl": "https://fangwenhe88.github.io/xhs-inbox/",
   "accounts": [
     {
@@ -26,6 +26,14 @@
       "platform": "小红书",
       "cadence": "先每周 2 篇试运行（周四、日 21:30），稳定后再评估；只做离线内容包，手机 App 手动发布",
       "accessPolicy": "零自动化：不登录/不打开后台/不CDP/不脚本/不截图/不读后台；仅离线产包 + 手机手动发布"
+    }
+  ],
+  "collections": [
+    {
+      "id": "reach-studio",
+      "name": "Reach Studio",
+      "note": "给 Agent-Reach 做的本地 Web 控制台 · 开源手搓记录",
+      "color": "#0EA5A4"
     }
   ],
   "items": [
@@ -496,7 +504,8 @@
         }
       ],
       "aiDeclared": true,
-      "originalDeclared": true
+      "originalDeclared": true,
+      "collection": "reach-studio"
     },
     {
       "id": "AL-003",
