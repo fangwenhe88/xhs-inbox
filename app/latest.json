@@ -1,15 +1,15 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3.0",
-  "apkUrl": "https://fangwenhe88.github.io/xhs-inbox/app/PublishBox-1.3.0.apk",
+  "versionCode": 5,
+  "versionName": "1.3.1",
+  "apkUrl": "https://fangwenhe88.github.io/xhs-inbox/app/PublishBox-1.3.1.apk",
   "notes": [
-    "新增：首页「新加入」置顶区——刚同步的新内容排最上面，不会再翻到底才找到",
+    "修复：点进内容再返回，筛选条件和列表滚动位置不再丢失——刚看的那篇还在原地",
+    "新增：首页「新加入」置顶区——刚同步的新内容排最上面",
     "新增：合集筛选——按「合集」看系列内容（如「合集 · Reach Studio」）",
     "新增：首页搜索——按标题 / 正文 / 标签快速找内容",
-    "新增：内容卡片与详情页显示所属合集",
-    "优化：筛选后显示「筛出 N 篇」，清空筛选一键恢复"
+    "新增：内容卡片与详情页显示所属合集"
   ],
-  "sizeBytes": 1960203,
-  "sha256": "14b638ef192b04cdb5e995593837698b6ba02f20a7958c246986e7ecc1fbcb44",
+  "sizeBytes": 1960197,
+  "sha256": "a42f2947df4798af458782e0ea62c0aa150566d4108da6113804f62ae171b882",
   "mandatory": false
 }
