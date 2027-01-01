@@ -2,7 +2,8 @@
 
 项目：Reach Studio — 打开浏览器，搜遍 14 个平台；每天只把新出现的内容推给你
 仓库：https://github.com/fangwenhe88/agent-reach-studio
-Release：https://github.com/fangwenhe88/agent-reach-studio/releases/tag/v0.2.0
+Release：https://github.com/fangwenhe88/agent-reach-studio/releases/tag/v0.3.0
+当前版本：v0.3.0（2027-01-01）— 监控模板、多 Webhook、错过补跑、结果排序与打开全部、⌘K 命令面板
 
 ## 平台分工与链接策略
 
