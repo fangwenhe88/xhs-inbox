@@ -1,8 +1,8 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "feedId": "xhs-inbox",
-  "title": "发布盒 · 小红书手动发布内容源",
-  "updatedAt": "2026-12-31T19:45:00+08:00",
+  "title": "发布盒 · 内容运营中枢",
+  "updatedAt": "2027-01-02T12:34:58+08:00",
   "baseUrl": "https://fangwenhe88.github.io/xhs-inbox/",
   "accounts": [
     {
@@ -823,5 +823,2388 @@
       "aiDeclared": true,
       "originalDeclared": true
     }
-  ]
+  ],
+  "ops": {
+    "schemaVersion": 2,
+    "generatedAt": "2027-01-02T12:34:53+08:00",
+    "snapshotLabel": "2027-01-02 实测快照",
+    "sourceNote": "站点：2027-01-02 实测 + SecondBrain 站群盘点；新媒体：newmedia-desk 台账/质检/outbox；App 只读展示，不改线上。",
+    "overview": {
+      "headline": "站群止血，内容归真源",
+      "summary": "25 个自有域中 22 个可打开，8 个站点 + 2 项内容/自动化共 10 项 P0；新媒体 9 个平台/账号矩阵运行中，1 篇头条重复稿被查重闸门拦下。",
+      "sitesTotal": 25,
+      "sitesReachable": 22,
+      "sitesNeedAction": 8,
+      "clientSites": 1,
+      "domainsExpiring60": 1,
+      "autoRenewOff": 13,
+      "platformsCount": 9,
+      "worksTotal": 10,
+      "siteLibraryTotal": 95,
+      "siteLibraryWarn": 3,
+      "tasksOpen": 21,
+      "p0Tasks": 10,
+      "updatedLabel": "2027-01-02 实测"
+    },
+    "platforms": [
+      {
+        "id": "xhs-digital",
+        "name": "小红书",
+        "account": "数字版权",
+        "mode": "manual",
+        "modeLabel": "手机手动",
+        "status": "limited",
+        "statusLabel": "功能限制至 1/5 17:36",
+        "color": "#2563EB",
+        "cadence": "解禁后先手动试发 1 篇，观察 48–72 小时；稳定后每周 2 篇（周二、五 20:30）",
+        "note": "零自动化：只做离线内容包，App 到点提醒，本人手机手动发布；期间不登录后台",
+        "nextAt": "2027-01-05 解禁",
+        "stats": [
+          {
+            "label": "离线包",
+            "value": "9 篇"
+          },
+          {
+            "label": "下一篇",
+            "value": "1/06 20:30"
+          },
+          {
+            "label": "节奏",
+            "value": "解禁后 2 篇/周"
+          }
+        ],
+        "recent": [
+          {
+            "title": "让AI每天替我扫14个平台，只报新的",
+            "status": "待发",
+            "time": "2/02 20:30"
+          },
+          {
+            "title": "把会议录音交给AI前，先删这3类内容",
+            "status": "待发",
+            "time": "1/08 20:30"
+          },
+          {
+            "title": "做PPT别先问AI，先定这3页结构",
+            "status": "待发",
+            "time": "1/06 20:30"
+          }
+        ]
+      },
+      {
+        "id": "xhs-learning",
+        "name": "小红书",
+        "account": "爱学习君",
+        "mode": "manual",
+        "modeLabel": "手机手动",
+        "status": "active",
+        "statusLabel": "正常 · 每周 2 篇试运行",
+        "color": "#D97706",
+        "cadence": "每周 2 篇（周四、周日 21:30）；稳定后再评估加到 3 篇",
+        "note": "零自动化；只做离线内容包并在手机 App 手动发布，不与数字版权共用选题/素材",
+        "nextAt": "2027-01-03 21:30",
+        "stats": [
+          {
+            "label": "离线包",
+            "value": "6 篇"
+          },
+          {
+            "label": "下一篇",
+            "value": "1/03 21:30"
+          },
+          {
+            "label": "节奏",
+            "value": "2 篇/周"
+          }
+        ],
+        "recent": [
+          {
+            "title": "带狗出门，牵引绳我会多检查这3处",
+            "status": "待发",
+            "time": "1/03 21:30"
+          },
+          {
+            "title": "睡前脑子停不下来，我会把这3件事写下来",
+            "status": "待发",
+            "time": "1/07 21:30"
+          },
+          {
+            "title": "路路寄养第一天走失，我最后悔没问这5句",
+            "status": "待发",
+            "time": "1/10 21:30"
+          }
+        ]
+      },
+      {
+        "id": "zhihu",
+        "name": "知乎",
+        "account": "阳光",
+        "mode": "auto",
+        "modeLabel": "工作台自动发布",
+        "status": "sprint",
+        "statusLabel": "Lv4 冲刺 · 差 496",
+        "color": "#0F766E",
+        "cadence": "1/1–1/10 冲刺期每天最多 1 篇（20:00–21:30）；常态回答 3–4 篇/周 + 文章 1 篇/周",
+        "note": "AI 前沿与个体机会；先查重→质量闸门→页面发布→核对；每日 19:20 先看数据再创作",
+        "nextAt": "1/10–1/14 冲 Lv4",
+        "stats": [
+          {
+            "label": "Lv3 成长",
+            "value": "2004 / 2500"
+          },
+          {
+            "label": "已发",
+            "value": "近 3 篇"
+          },
+          {
+            "label": "草稿",
+            "value": "1 篇待定"
+          }
+        ],
+        "recent": [
+          {
+            "title": "大厂关停Agent产品：学智能体，别停在“搭一个聊天框”",
+            "status": "草稿待定",
+            "time": "1/01 15:44"
+          },
+          {
+            "title": "普通人怎样使用AI赚钱？先分清三种钱",
+            "status": "已发布",
+            "time": "1/01 14:15"
+          },
+          {
+            "title": "现在的Agent太费token了…怎么能省啊？",
+            "status": "已发布",
+            "time": "12/31 17:43"
+          }
+        ]
+      },
+      {
+        "id": "toutiao",
+        "name": "头条号",
+        "account": "有感",
+        "mode": "auto",
+        "modeLabel": "工作台自动发布",
+        "status": "limited",
+        "statusLabel": "修复期 · 1 篇被查重拦截",
+        "color": "#B42318",
+        "cadence": "修复期每天 1 篇主稿（1200–2000 字，18:30–20:30）；微头条只在热点/邀请时加发",
+        "note": "默认声明「头条首发」+「个人观点，仅供参考」，不勾选「引用AI」；同平台严格查重",
+        "nextAt": "今日待重写 1 篇",
+        "stats": [
+          {
+            "label": "近期已发",
+            "value": "3 条"
+          },
+          {
+            "label": "闸门拦截",
+            "value": "1 篇"
+          },
+          {
+            "label": "节奏",
+            "value": "1 主稿/天"
+          }
+        ],
+        "recent": [
+          {
+            "title": "一人公司赚钱的3笔账：获客、交付、复购，先补哪一笔",
+            "status": "重复拦截",
+            "time": "1/02 10:52"
+          },
+          {
+            "title": "AI岗位平均月薪超6万：普通人转行，先补哪3个位置",
+            "status": "已发布",
+            "time": "12/31 15:17"
+          },
+          {
+            "title": "AI时代，普通人的工作会先被改变哪三件事",
+            "status": "已发布",
+            "time": "12/30 20:59"
+          }
+        ]
+      },
+      {
+        "id": "baijiahao",
+        "name": "百家号",
+        "account": "AI科技前沿",
+        "mode": "auto",
+        "modeLabel": "工作台自动发布",
+        "status": "active",
+        "statusLabel": "正常 · 已排期",
+        "color": "#1D4ED8",
+        "cadence": "每周 2 篇原创旗舰图文（周二、五 21:00 左右），48h 复盘后再评估加频",
+        "note": "AI 科技与商业媒体；关闭自动文字成片，AI 生成声明如实勾选；遇验证立即停",
+        "nextAt": "已排 1/01 21:00 · 待回查",
+        "stats": [
+          {
+            "label": "已排期",
+            "value": "1 篇"
+          },
+          {
+            "label": "节奏",
+            "value": "2 篇/周"
+          },
+          {
+            "label": "复盘",
+            "value": "发布后 48h"
+          }
+        ],
+        "recent": [
+          {
+            "title": "AI写会议纪要别直接发群里：先做这3步脱敏",
+            "status": "平台已定时",
+            "time": "1/01 21:00"
+          }
+        ]
+      },
+      {
+        "id": "sohu",
+        "name": "搜狐号",
+        "account": "华青创新",
+        "mode": "auto",
+        "modeLabel": "工作台自动发布",
+        "status": "active",
+        "statusLabel": "正常 · 今日 09:30 排期",
+        "color": "#7C3AED",
+        "cadence": "每周 3 篇（周一/三/五 9:30–10:30，每天最多 1 篇）",
+        "note": "商业财经与科技趋势；原创声明 + AI 声明如实勾选；文末抛具体讨论问题",
+        "nextAt": "1/02 09:30 · 待回查",
+        "stats": [
+          {
+            "label": "已排期",
+            "value": "1 篇"
+          },
+          {
+            "label": "节奏",
+            "value": "3 篇/周"
+          },
+          {
+            "label": "复盘",
+            "value": "48h"
+          }
+        ],
+        "recent": [
+          {
+            "title": "把重复表格交给AI前，先做这3个字段检查",
+            "status": "平台已定时",
+            "time": "1/02 09:30"
+          }
+        ]
+      },
+      {
+        "id": "bilibili",
+        "name": "B站",
+        "account": "UP主",
+        "mode": "auto",
+        "modeLabel": "工作台自动发布",
+        "status": "active",
+        "statusLabel": "正常 · 已排期",
+        "color": "#0369A1",
+        "cadence": "主视频 2 条/周（周三、五 18:00–20:00）+ 专栏图文 1–2 篇/周辅助搜索",
+        "note": "AI 实操与效率教程；先展示成品再拆步骤；连续 4 周后按数据调整",
+        "nextAt": "已排 1/01 18:00 · 待回查",
+        "stats": [
+          {
+            "label": "已排期",
+            "value": "1 专栏"
+          },
+          {
+            "label": "节奏",
+            "value": "2 视频 + 专栏/周"
+          },
+          {
+            "label": "复盘",
+            "value": "连续 4 周"
+          }
+        ],
+        "recent": [
+          {
+            "title": "我用AI把重复表格自动化：完整流程与3个踩坑",
+            "status": "平台已定时",
+            "time": "1/01 18:00"
+          }
+        ]
+      },
+      {
+        "id": "kuaishou",
+        "name": "快手",
+        "account": "待登录",
+        "mode": "pending_login",
+        "modeLabel": "未登录 · 暂停排期",
+        "status": "paused",
+        "statusLabel": "待扫码登录后纳入",
+        "color": "#EA580C",
+        "cadence": "计划每周 3 条 9:16 短视频（周二/四/六 19:50）；先发满 6 条测试",
+        "note": "素材可与 B站共享，但必须按竖屏节奏重新剪辑；同一平台严禁重复素材",
+        "nextAt": "登录后启动",
+        "stats": [
+          {
+            "label": "已排期",
+            "value": "0 条"
+          },
+          {
+            "label": "节奏",
+            "value": "3 条/周"
+          },
+          {
+            "label": "状态",
+            "value": "未登录"
+          }
+        ],
+        "recent": []
+      },
+      {
+        "id": "wechat",
+        "name": "微信公众号",
+        "account": "矩阵",
+        "mode": "external",
+        "modeLabel": "Mac mini 既有流程",
+        "status": "external",
+        "statusLabel": "独立流程 · 不在 A 机调度",
+        "color": "#15803D",
+        "cadence": "沿用 Mac mini 公众号矩阵既有流程；每个号独占角度，一稿一号不跨号复用",
+        "note": "不在 A 机工作台排期；App 仅汇总提醒，不接管发布",
+        "nextAt": "按 Mac mini 排期",
+        "stats": [
+          {
+            "label": "调度方",
+            "value": "Mac mini"
+          },
+          {
+            "label": "规则",
+            "value": "一稿一号"
+          },
+          {
+            "label": "接入",
+            "value": "只读提醒"
+          }
+        ],
+        "recent": []
+      }
+    ],
+    "tasks": [
+      {
+        "id": "T-P0-01",
+        "title": "adina.xin 立即开启自动续费或续费",
+        "priority": "P0",
+        "category": "域名",
+        "due": "2027-01-10",
+        "dueLabel": "1/10 前",
+        "target": "adina.xin",
+        "detail": "3/2 到期，仅剩约 59 天，自动续费未开；它是珠宝线的核心主域，绝不能丢。",
+        "steps": [
+          "登录域名账号确认 adina.xin 到期日 2027-03-02",
+          "开启自动续费，或直接续费 1 年",
+          "把续费成功截图/订单号回填站点运营台账"
+        ]
+      },
+      {
+        "id": "T-P0-02",
+        "title": "dcright.cn 排查 281 篇 → 18 URL 内容断层",
+        "priority": "P0",
+        "category": "站点",
+        "due": "2027-01-10",
+        "dueLabel": "1/10 前",
+        "target": "dcright.cn",
+        "detail": "旧 WordPress 记录 281 篇，当前静态 sitemap 仅 18 个 URL、百度仅 1 条；疑似改版未做 301，正在漏权重。",
+        "steps": [
+          "导出旧 WP 全部 permalink 与线上状态码",
+          "404 的旧链接补 301 到新对应页或恢复原页",
+          "重提交 sitemap，观察 7 天收录变化"
+        ]
+      },
+      {
+        "id": "T-P0-03",
+        "title": "adinalove.cn 下线 3 篇旧「亲密关系沟通」文",
+        "priority": "P0",
+        "category": "内容",
+        "due": "2027-01-10",
+        "dueLabel": "1/10 前",
+        "target": "adinalove.cn",
+        "detail": "线上仍挂 3 篇旧情感沟通文，与当前「珠宝礼物」定位冲突；库内 11 篇虽全过质检，但线上旧文必须先处理。",
+        "steps": [
+          "核对 3 篇旧文 URL 与当前定位",
+          "下线并 410，或 301 到对应珠宝礼物文章",
+          "更新 sitemap 并回写 SecondBrain 定位卡"
+        ]
+      },
+      {
+        "id": "T-P0-04",
+        "title": "zbaoz.cn 迁走 3 篇旧资质文并决定是否并入 adina.xin",
+        "priority": "P0",
+        "category": "内容",
+        "due": "2027-01-10",
+        "dueLabel": "1/10 前",
+        "target": "zbaoz.cn",
+        "detail": "线上仍挂 3 篇旧「科技企业资质申报」文，与珠宝定位冲突；站内还有「国家级」等广告法风险词。",
+        "steps": [
+          "旧资质文迁移到 jt1991.top 并 301",
+          "清理广告法绝对化/极限词",
+          "拍板：并入 adina.xin 并在 3/25 到期前不续费，或独立保留"
+        ]
+      },
+      {
+        "id": "T-P0-05",
+        "title": "quxuefo.com 恢复 DNSPod 正常解析",
+        "priority": "P0",
+        "category": "站点",
+        "due": "2027-01-10",
+        "dueLabel": "1/10 前",
+        "target": "quxuefo.com",
+        "detail": "已续费到 2027-12-04，但 DNS 仍停在过期停放（NS expire01/expire02.dnspod.net，A 指向过期页），HTTP/HTTPS 均不可用。",
+        "steps": [
+          "登录 DNSPod 把 NS 改回正常解析",
+          "A 记录指回 94 服务器并恢复 HTTPS 证书",
+          "修好只归档，不再给该站投新内容"
+        ]
+      },
+      {
+        "id": "T-P0-06",
+        "title": "数字版权.com 1/10 前拍板：建议不续费",
+        "priority": "P0",
+        "category": "决策",
+        "due": "2027-01-10",
+        "dueLabel": "1/10 前",
+        "target": "数字版权.com",
+        "detail": "2/6 到期（约 35 天），自动续费待确认；与 dcright.cn 主题重复、无访问统计、为 IDN 域名。",
+        "steps": [
+          "确认自动续费目前是否开启，避免拍板前误扣",
+          "若确认不续：关闭自动续费并记录日期",
+          "若保留：立刻续费，仅作落地页，不再投内容"
+        ]
+      },
+      {
+        "id": "T-P0-07",
+        "title": "baixji.com 百度违规标题与安全排查",
+        "priority": "P0",
+        "category": "站点",
+        "due": "2027-01-10",
+        "dueLabel": "1/10 前",
+        "target": "baixji.com",
+        "detail": "百度 site: 首条出现无关违规标题，首页与 sitemap 均干净，疑似旧索引污染或模板注入；它是获客主站，先保不动、只排查。",
+        "steps": [
+          "百度搜索 site:baixji.com 截图留存异常标题",
+          "全站查首页源码/sitemap/robots 与搜索词",
+          "做安全扫描；先续费保住域名，再决定是否申诉"
+        ]
+      },
+      {
+        "id": "T-P0-08",
+        "title": "暂停旧「20 站内容运营」自动生成，收窄白名单",
+        "priority": "P0",
+        "category": "自动化",
+        "due": "2027-01-10",
+        "dueLabel": "1/10 前",
+        "target": "B 机 WorkBuddy",
+        "detail": "旧 26 域提示词覆盖客户/失效域名；SecondBrain 定位卡仍是旧定位（adinalove=亲密关系、zbaoz=资质申报、huaqai.cn=软件交易），但定时任务仍按它自动产草稿。",
+        "steps": [
+          "暂停或改窄 20 站草稿任务的范围与账号",
+          "先把定位卡改成最新：珠宝/华青/数字版权各自分工",
+          "白名单加入 adina.xin、adinalove.cn、zbaoz.cn 的冲突检查"
+        ]
+      },
+      {
+        "id": "T-P0-09",
+        "title": "shuzibq.com 紧盯 TLS 证书续期（剩 32 天）",
+        "priority": "P0",
+        "category": "站点",
+        "due": "2027-02-03",
+        "dueLabel": "2/3 前",
+        "target": "shuzibq.com",
+        "detail": "TLS 仅剩约 32 天，是自有站里最早到期的证书；自动续费已开，但证书必须确认自动续期成功。",
+        "steps": [
+          "确认证书签发方式与自动续期任务（acme/certbot）",
+          "在 1/20 前确认已成功续签",
+          "若自动续期失败，手动续签并检查 443"
+        ]
+      },
+      {
+        "id": "T-P0-10",
+        "title": "打回重复稿《一人公司赚钱的3笔账》并重写",
+        "priority": "P0",
+        "category": "内容",
+        "due": "2027-01-03",
+        "dueLabel": "今天",
+        "target": "头条号",
+        "detail": "质量闸门拦截：标题与历史内容完全相同，正文 Jaccard 100%，还带 17 个小标题与「2026年」时锚。禁止绕过闸门直接发。",
+        "steps": [
+          "更换角度与标题，不沿用原句",
+          "重写开头与论证结构，按同平台查重阈值重过闸门",
+          "小标题压到 6 个以内，去除时间锚点后再排期"
+        ]
+      },
+      {
+        "id": "T-P1-01",
+        "title": "全站补接访问统计，并过滤云厂商 IP/扫描流量",
+        "priority": "P1",
+        "category": "数据",
+        "due": "2027-01-31",
+        "dueLabel": "1/31 前",
+        "target": "访问统计",
+        "detail": "13 个已配 key 站零上报、4 站未接入；dcopyright.com 的 14,751 human PV 与扫描特征一致，中台过滤不净云厂商 IP。",
+        "steps": [
+          "逐站验证 beacon 是否加载、site 参数是否正确",
+          "在中台按 ASN/IP 段过滤云厂商与扫描流量",
+          "把真实 PV/UV 重新汇总到本周简报"
+        ]
+      },
+      {
+        "id": "T-P1-02",
+        "title": "回查搜狐号 / B站 / 百家号定时发布结果",
+        "priority": "P1",
+        "category": "平台",
+        "due": "2027-01-03",
+        "dueLabel": "今天",
+        "target": "自动发布",
+        "detail": "搜狐号 1/2 09:30、B站 1/1 18:00、百家号 1/1 21:00 的排期已到点，需要回查是否已发布并回填链接。",
+        "steps": [
+          "打开各平台内容管理页核对状态",
+          "把真实链接与发布时间写回 outbox/publish_result.json",
+          "若未发出，查明是否遇到验证码/审核并记录"
+        ]
+      },
+      {
+        "id": "T-P1-03",
+        "title": "weichatwork.cn 修 daily audit 的 sitemap 误报",
+        "priority": "P1",
+        "category": "自动化",
+        "due": "2027-01-15",
+        "dueLabel": "1/15 前",
+        "target": "weichatwork.cn",
+        "detail": "站点使用 sitemap-index，审计脚本却去抓 /sitemap.xml，每天误报；修脚本，不要改站点 URL。",
+        "steps": [
+          "在 daily.sh/siteops 审计中识别 sitemap-index 的 child sitemap",
+          "避免重复告警，更新配置后重跑一次",
+          "把 Wave1 改造基线记录为 11 个 URL"
+        ]
+      },
+      {
+        "id": "T-P1-04",
+        "title": "知乎冲刺 Lv4：1/10–1/14 前补 496 成长分",
+        "priority": "P1",
+        "category": "平台",
+        "due": "2027-01-14",
+        "dueLabel": "1/14 前",
+        "target": "知乎·阳光",
+        "detail": "当前 Lv3 2004/2500，差 496；冲刺期每天最多 1 篇主稿，20:00–21:30 发布，19:20 先看数据再创作。",
+        "steps": [
+          "每天 19:20 看前一日阅读/推荐/互动",
+          "回答优先选有搜索流量的问题，不跨平台照搬",
+          "1/10 与 1/13 复盘成长分进度"
+        ]
+      },
+      {
+        "id": "T-P1-05",
+        "title": "小红书数字版权：1/5 解禁后先手机试发 1 篇",
+        "priority": "P1",
+        "category": "平台",
+        "due": "2027-01-05",
+        "dueLabel": "1/5 后",
+        "target": "小红书·数字版权",
+        "detail": "账号功能限制至 2027-01-05 17:36；限制期内零动作，不登录后台、不做任何自动化访问。",
+        "steps": [
+          "1/5 17:36 之后先检查账号状态",
+          "手机手动试发 1 篇（建议 DC-001，1/6 20:30）",
+          "观察 48–72 小时无异常再按每周 2 篇恢复"
+        ]
+      },
+      {
+        "id": "T-P1-06",
+        "title": "huaqai.cn 4/8 前确认 301 合并到 huaqai.com",
+        "priority": "P1",
+        "category": "决策",
+        "due": "2027-04-08",
+        "dueLabel": "4/8 前",
+        "target": "huaqai.cn",
+        "detail": "华青 .cn 与 .com 同品牌双开、内容几乎空白；huaqai.cn 是旧 eweishop 共享根，不能直接重建或删目录，先确认无交易/登录依赖。",
+        "steps": [
+          "确认 huaqai.cn 是否仍有交易/登录依赖",
+          "无依赖则做 301 → huaqai.com，并保留关键页面映射",
+          "完成后检查是否要取消 .cn 自动续费"
+        ]
+      },
+      {
+        "id": "T-P1-07",
+        "title": "珠宝四站收缩：留 adina.xin + adinalove.cn，jewelsj 3/19 前定去留",
+        "priority": "P1",
+        "category": "决策",
+        "due": "2027-03-19",
+        "dueLabel": "3/19 前",
+        "target": "珠宝站群",
+        "detail": "四站定位重叠（adina.xin 主品牌、adinalove.cn 礼赠获客、zbaoz.cn 旧资质污染、jewelsj.com B2B 询盘弱）。",
+        "steps": [
+          "看 jewelsj.com 近 30 天是否有 B2B 询盘",
+          "无询盘则不续（3/19 到期），有则只保留供应链笔记定位",
+          "zbaoz.cn 建议并入 adina.xin，旧文迁移后 301"
+        ]
+      },
+      {
+        "id": "T-P1-08",
+        "title": "fangwenhe.cn 3/25 前续费并开自动续费，加 Go 订阅表单",
+        "priority": "P1",
+        "category": "域名",
+        "due": "2027-03-25",
+        "dueLabel": "3/25 前",
+        "target": "fangwenhe.cn",
+        "detail": "Wave1 一人公司 IP 站，3/25 到期且自动续费未开；改造时去真名化，只保留公开品牌。",
+        "steps": [
+          "先续费/开自动续费",
+          "Wave1 独立前端视觉 + Go 订阅/联系表单",
+          "保留现有 11 个 URL 与 14 篇内容"
+        ]
+      },
+      {
+        "id": "T-P1-09",
+        "title": "huaqai.com 4/8 前续费；库内 8 篇审后上线",
+        "priority": "P1",
+        "category": "站点",
+        "due": "2027-04-08",
+        "dueLabel": "4/8 前",
+        "target": "huaqai.com",
+        "detail": "华青主品牌重建站；线上 0 文 + 17 页，内容库 8 篇在 siteops 中但未上线；还有约 1.1 万条历史垃圾草稿不要复活。",
+        "steps": [
+          "在 4/8 到期前续费并开自动续费",
+          "审核 8 篇库内文章后部署上线",
+          "旧 1.1 万草稿保持不导入"
+        ]
+      },
+      {
+        "id": "T-P1-10",
+        "title": "部署 jt1991.top 库里缺的 3 篇，确认 ph1 子域去留",
+        "priority": "P1",
+        "category": "站点",
+        "due": "2027-01-20",
+        "dueLabel": "1/20 前",
+        "target": "jt1991.top",
+        "detail": "内容库 8 篇，线上 sitemap 仅 5 个 URL；ph1.jt1991.top 注册表称已停但实测 200，状态不一致。",
+        "steps": [
+          "把缺的 3 篇部署上线并更新 sitemap",
+          "检查 ph1 子域是否仍在使用",
+          "Wave1 加 Go 线索表单，保留现有 URL"
+        ]
+      },
+      {
+        "id": "T-P2-01",
+        "title": "快手未登录：登录后再纳入排期",
+        "priority": "P2",
+        "category": "平台",
+        "due": "",
+        "dueLabel": "登录后",
+        "target": "快手",
+        "detail": "当前未扫码登录，不排期；素材可从 B站共享，但必须重新剪成 9:16 竖屏，同平台严禁重复。",
+        "steps": [
+          "需要启动时先扫码登录",
+          "登录后补平台规则，再建首批 6 条测试队列"
+        ]
+      }
+    ],
+    "sites": [
+      {
+        "domain": "360wwww.cn",
+        "owner": "self",
+        "grade": "A",
+        "gradeLabel": "主域冻结",
+        "priority": "P1",
+        "status": "warn",
+        "statusLabel": "正常 · 核续费余额",
+        "title": "360wwww.cn",
+        "tagline": "沅宇宙主域 · 工业互联网平台（WordPress 冻结）",
+        "stack": "WordPress",
+        "server": "94",
+        "dns": "DNSPod",
+        "wave": "冻结",
+        "inventory": "sitemap 4 个一级子 sitemap（含页/文章/分类）",
+        "positioning": "主域与子域地基：矿眸、原智、Crush 键盘等子域分别独立运营；主域不再改版、不再迁移。",
+        "recommendation": "主域冻结不重建；核对腾讯云账号 4 的自动续费余额。",
+        "risks": [
+          "自动续费虽已开，但需确认扣款账号余额",
+          "百度仅 2 条且多为子域结果，主域存在感弱"
+        ],
+        "tags": [
+          "沅宇宙",
+          "主域",
+          "冻结"
+        ],
+        "expire": "2027-04-06",
+        "daysLeft": 94,
+        "autoRenew": 1,
+        "autoRenewLabel": "已开",
+        "tlsDays": 80,
+        "httpsCode": 200,
+        "humanPv": 0,
+        "humanUv": 0,
+        "trafficNote": "已配 key，近 7 天 0 上报（疑似未埋点）",
+        "baidu": 2,
+        "indexNote": "",
+        "libraryCount": null,
+        "libraryWarn": null,
+        "libraryAvgScore": null,
+        "libraryDrift": ""
+      },
+      {
+        "domain": "ayalm.com",
+        "owner": "self",
+        "grade": "A",
+        "gradeLabel": "红线 · 绝不动",
+        "priority": "",
+        "status": "ok",
+        "statusLabel": "正常 · 红线冻结",
+        "title": "ayalm.com",
+        "tagline": "艾蒂娜官网 · 定制电商系统开发（红线绝不动）",
+        "stack": "WordPress",
+        "server": "122",
+        "dns": "DNSPod",
+        "wave": "红线",
+        "inventory": "约 2,668 文 + 70 页 · sitemap 3,315 URL · 57 个活跃子域",
+        "positioning": "公司主官网与业务系统入口（auth/engine/hqcx/testapp 等子域），绑定登录、业务与客户链路。",
+        "recommendation": "只按既有运维规范维护；任何迁移、改版、内容试验都不碰。",
+        "risks": [
+          "绑定大量业务系统与登录/支付链路，误动影响公司官网与客户"
+        ],
+        "tags": [
+          "艾蒂娜",
+          "官网",
+          "红线"
+        ],
+        "expire": "2027-08-29",
+        "daysLeft": 239,
+        "autoRenew": 1,
+        "autoRenewLabel": "已开",
+        "tlsDays": 69,
+        "httpsCode": 200,
+        "humanPv": 0,
+        "humanUv": 0,
+        "trafficNote": "已配 key，近 7 天 0 上报（疑似未埋点）",
+        "baidu": 16,
+        "indexNote": "",
+        "libraryCount": null,
+        "libraryWarn": null,
+        "libraryAvgScore": null,
+        "libraryDrift": ""
+      },
+      {
+        "domain": "weichatwork.com",
+        "owner": "self",
+        "grade": "A",
+        "gradeLabel": "核心业务冻结",
+        "priority": "",
+        "status": "ok",
+        "statusLabel": "正常 · 业务冻结",
+        "title": "weichatwork.com",
+        "tagline": "企业宝 · 分销商城 SaaS（核心业务，不整体迁移）",
+        "stack": "WordPress",
+        "server": "122",
+        "dns": "DNSPod",
+        "wave": "冻结",
+        "inventory": "约 1,283 文 + 9 页 · sitemap 1,195 URL",
+        "positioning": "白小极分销商城 SaaS 与区块链分账主站，绑定业务与客户；与 baixji.com 关键词有内部竞争。",
+        "recommendation": "有登录/支付链路，不整体迁移；如要加知识栏目，只在独立路径做新板块。",
+        "risks": [
+          "与 baixji.com 关键词内部竞争",
+          "系统耦合深，不能贸然改模板/改链接"
+        ],
+        "tags": [
+          "华青",
+          "SaaS",
+          "冻结"
+        ],
+        "expire": "2027-11-28",
+        "daysLeft": 330,
+        "autoRenew": 1,
+        "autoRenewLabel": "已开",
+        "tlsDays": 53,
+        "httpsCode": 200,
+        "humanPv": 0,
+        "humanUv": 0,
+        "trafficNote": "已配 key，近 7 天 0 上报（疑似未埋点）",
+        "baidu": null,
+        "indexNote": "未核验（百度验证码拦截）",
+        "libraryCount": null,
+        "libraryWarn": null,
+        "libraryAvgScore": null,
+        "libraryDrift": ""
+      },
+      {
+        "domain": "baixji.com",
+        "owner": "self",
+        "grade": "C",
+        "gradeLabel": "核心获客 · P0 安全核查",
+        "priority": "P0",
+        "status": "p0",
+        "statusLabel": "P0 违规索引待查",
+        "title": "baixji.com",
+        "tagline": "白小极 · 分销商城系统与源码获客主站",
+        "stack": "PbootCMS + SQLite",
+        "server": "124",
+        "dns": "Cloudflare",
+        "wave": "Wave3 再考虑",
+        "inventory": "sitemap 118 URL；百度收录约 40 条",
+        "positioning": "分销商城系统/源码软件的获客主站，承担咨询转化；百度首条出现无关违规标题，疑似旧索引污染。",
+        "recommendation": "先保不动；先查百度违规标题与全站安全；7/30 到期前续费并开自动续费；Wave3 再考虑 1:1 重做。",
+        "risks": [
+          "百度首条出现无关违规标题（首页/sitemap 干净）",
+          "自动续费未开（2027-07-30 到期）"
+        ],
+        "tags": [
+          "华青",
+          "获客",
+          "百度"
+        ],
+        "expire": "2027-07-30",
+        "daysLeft": 209,
+        "autoRenew": false,
+        "autoRenewLabel": "未开",
+        "tlsDays": 53,
+        "httpsCode": 200,
+        "humanPv": 0,
+        "humanUv": 0,
+        "trafficNote": "已配 key，近 7 天 0 上报（疑似未埋点）",
+        "baidu": 40,
+        "indexNote": "百度收录约 40 条，但首条异常",
+        "libraryCount": null,
+        "libraryWarn": null,
+        "libraryAvgScore": null,
+        "libraryDrift": ""
+      },
+      {
+        "domain": "dcopyright.com",
+        "owner": "self",
+        "grade": "B2",
+        "gradeLabel": "第二批 · 只改新板块",
+        "priority": "P1",
+        "status": "warn",
+        "statusLabel": "只改新板块 · 剔除扫描流量",
+        "title": "dcopyright.com",
+        "tagline": "数字版权交易平台 · 国内老电商 + 海外 CF Pages",
+        "stack": "旧 eweishop + 静态 overlay",
+        "server": "124",
+        "dns": "Cloudflare",
+        "wave": "Wave2",
+        "inventory": "国内 sitemap 15 URL（insights 7 篇）· 英文站 37 URL（23 guides / 3 商品）",
+        "positioning": "国内主站保留旧交易平台不动；只改新 /insights/ 与 /tools/ 板块；英文站 en.dcopyright.com 继续 CF Pages。",
+        "recommendation": "只改新板块，老电商页面一个字节不动；访问统计必须剔除扫描流量。",
+        "risks": [
+          "原始 14,751 human PV 与扫描特征一致，不可当真",
+          "国内前排旧商品页与版权主题混杂"
+        ],
+        "tags": [
+          "数字版权",
+          "交易平台",
+          "海外站"
+        ],
+        "expire": "2027-11-28",
+        "daysLeft": 330,
+        "autoRenew": 1,
+        "autoRenewLabel": "已开",
+        "tlsDays": 51,
+        "httpsCode": 200,
+        "humanPv": null,
+        "humanUv": null,
+        "trafficNote": "原始 14,751 human PV 与扫描特征一致，不计入真实流量",
+        "baidu": 2727,
+        "indexNote": "百度收录约 2,727 条（数字版权主关键词）",
+        "libraryCount": 3,
+        "libraryWarn": 0,
+        "libraryAvgScore": 100.0,
+        "libraryDrift": ""
+      },
+      {
+        "domain": "dcright.cn",
+        "owner": "self",
+        "grade": "B2",
+        "gradeLabel": "第二批 · P0 断层救火",
+        "priority": "P0",
+        "status": "p0",
+        "statusLabel": "P0 内容断层",
+        "title": "dcright.cn",
+        "tagline": "DC RIGHT 数字版权 · 静态新壳 + 旧 WordPress",
+        "stack": "静态新壳 + 旧 WP（后端）",
+        "server": "124",
+        "dns": "Cloudflare",
+        "wave": "Wave2",
+        "inventory": "当前 sitemap 18 URL；旧 WordPress 记录 281 篇",
+        "positioning": "数字版权登记/区块链存证/版权交易；改版后旧内容大量消失，百度仅 1 条。",
+        "recommendation": "导出旧 WP permalink 对线上状态，404 补 301 或恢复；重提交 sitemap；定制前端 + Go 预审表单。",
+        "risks": [
+          "281 篇 → 18 URL 内容断层，疑似权重损失",
+          "百度仅 1 条",
+          "博客 bad-path 404 计数短时暴涨"
+        ],
+        "tags": [
+          "数字版权",
+          "断层",
+          "Wave2"
+        ],
+        "expire": "2027-11-28",
+        "daysLeft": 330,
+        "autoRenew": 1,
+        "autoRenewLabel": "已开",
+        "tlsDays": 53,
+        "httpsCode": 200,
+        "humanPv": 0,
+        "humanUv": 0,
+        "trafficNote": "已配 key，近 7 天 0 上报（疑似未埋点）",
+        "baidu": 1,
+        "indexNote": "百度收录约 1 条",
+        "libraryCount": null,
+        "libraryWarn": null,
+        "libraryAvgScore": null,
+        "libraryDrift": ""
+      },
+      {
+        "domain": "weichatwork.cn",
+        "owner": "self",
+        "grade": "B1",
+        "gradeLabel": "Wave1 首批定制",
+        "priority": "",
+        "status": "ok",
+        "statusLabel": "Wave1 · 正常",
+        "title": "weichatwork.cn",
+        "tagline": "数字文化产权交易 · 权利结构与交易实务",
+        "stack": "Astro 静态",
+        "server": "124",
+        "dns": "DNSPod",
+        "wave": "Wave1",
+        "inventory": "内容库 9 篇（8 中 1 英）· sitemap-index 11 URL",
+        "positioning": "数字文化产权交易的知识与实操内容站；把权利结构、授权链路、交易实务讲清，区别于 dcopyright.com 交易平台。",
+        "recommendation": "Wave1 首批定制：独立前端视觉 + 单一 Go 站点网关；修审计脚本的 sitemap 误报；保留全部现有 URL。",
+        "risks": [
+          "daily audit 指向 /sitemap.xml 误报，掩盖真实问题",
+          "内容量仍少（9 篇）"
+        ],
+        "tags": [
+          "数字版权",
+          "Wave1",
+          "内容站"
+        ],
+        "expire": "2027-11-28",
+        "daysLeft": 330,
+        "autoRenew": 1,
+        "autoRenewLabel": "已开",
+        "tlsDays": 53,
+        "httpsCode": 200,
+        "humanPv": 43,
+        "humanUv": 43,
+        "trafficNote": "",
+        "baidu": null,
+        "indexNote": "未核验（百度验证码拦截）",
+        "libraryCount": 9,
+        "libraryWarn": 0,
+        "libraryAvgScore": 100.0,
+        "libraryDrift": ""
+      },
+      {
+        "domain": "adina.xin",
+        "owner": "self",
+        "grade": "A",
+        "gradeLabel": "核心珠宝 · P0 续费",
+        "priority": "P0",
+        "status": "p0",
+        "statusLabel": "P0 立即续费",
+        "title": "adina.xin",
+        "tagline": "艾蒂娜珠宝定制 · 彩宝选购与首饰保养决策参考",
+        "stack": "WordPress",
+        "server": "124",
+        "dns": "Cloudflare",
+        "wave": "冻结",
+        "inventory": "19 文 + 8 页 · sitemap 137 URL（含商城页）· 库内 8 篇未上线",
+        "positioning": "珠宝主线核心主域：定制/彩宝/保养决策内容 + 商城；品牌与信任锚，营收相关，不能丢。",
+        "recommendation": "P0：立即开启自动续费或直接续费；库内 8 篇先审再上线；核心主域冻结，不做大改。",
+        "risks": [
+          "2027-03-02 到期，自动续费未开",
+          "库内 8 篇线上未上线"
+        ],
+        "tags": [
+          "珠宝",
+          "主域",
+          "核心"
+        ],
+        "expire": "2027-03-02",
+        "daysLeft": 59,
+        "autoRenew": false,
+        "autoRenewLabel": "未开",
+        "tlsDays": 57,
+        "httpsCode": 200,
+        "humanPv": 0,
+        "humanUv": 0,
+        "trafficNote": "已配 key，近 7 天 0 上报（疑似未埋点）",
+        "baidu": null,
+        "indexNote": "未核验（百度验证码拦截）",
+        "libraryCount": 8,
+        "libraryWarn": 0,
+        "libraryAvgScore": 100.0,
+        "libraryDrift": "库内 8 篇，线上尚未上线"
+      },
+      {
+        "domain": "ayalm.cn",
+        "owner": "self",
+        "grade": "A",
+        "gradeLabel": "商标业务冻结",
+        "priority": "",
+        "status": "ok",
+        "statusLabel": "正常 · 业务冻结",
+        "title": "ayalm.cn",
+        "tagline": "中国商标注册网 · 商标查询/注册/驳回复审",
+        "stack": "静态 SPA",
+        "server": "124 + 101 业务系统",
+        "dns": "DNSPod",
+        "wave": "冻结",
+        "inventory": "sitemap 9 URL；有 10 篇历史低质稿（107 字，0 通过）",
+        "positioning": "商标业务落地页 + auth/engine/hqcx.ayalm.cn 等业务系统入口；绑定业务登录与客户链路。",
+        "recommendation": "冻结；业务子域不动；旧低质稿不再发，不要按内容站改造。",
+        "risks": [
+          "10 篇历史低质稿拉低质量分",
+          "绑定业务系统，不能迁移"
+        ],
+        "tags": [
+          "艾蒂娜",
+          "商标",
+          "冻结"
+        ],
+        "expire": "2027-08-29",
+        "daysLeft": 239,
+        "autoRenew": 1,
+        "autoRenewLabel": "已开",
+        "tlsDays": 50,
+        "httpsCode": 200,
+        "humanPv": 0,
+        "humanUv": 0,
+        "trafficNote": "已配 key，近 7 天 0 上报（疑似未埋点）",
+        "baidu": null,
+        "indexNote": "未核验（百度验证码拦截）",
+        "libraryCount": null,
+        "libraryWarn": null,
+        "libraryAvgScore": null,
+        "libraryDrift": ""
+      },
+      {
+        "domain": "huaqai.cn",
+        "owner": "self",
+        "grade": "D",
+        "gradeLabel": "待合并",
+        "priority": "P1",
+        "status": "decision",
+        "statusLabel": "待确认合并 · 4/8 到期",
+        "title": "huaqai.cn",
+        "tagline": "华青创新人工智能（旧 eweishop 共享根）",
+        "stack": "eWeishop 共享根",
+        "server": "124",
+        "dns": "Cloudflare",
+        "wave": "合并候选",
+        "inventory": "无 sitemap；共享动态目录，与其它站共用根",
+        "positioning": "旧华青 AI 站，与 huaqai.com 同品牌双开、内容几乎空白；共用 eweishop 根目录，不能直接删除/重建。",
+        "recommendation": "先确认无交易/登录依赖，再在 4/8 到期前 301 合并到 huaqai.com；不要动共享根；确认自动续费避免误扣。",
+        "risks": [
+          "与 huaqai.com 同品牌双开",
+          "自动续费未开（2027-04-08 到期）",
+          "共享根，误删会牵连其他站"
+        ],
+        "tags": [
+          "华青",
+          "合并候选"
+        ],
+        "expire": "2027-04-08",
+        "daysLeft": 96,
+        "autoRenew": false,
+        "autoRenewLabel": "未开",
+        "tlsDays": 53,
+        "httpsCode": 200,
+        "humanPv": 0,
+        "humanUv": 0,
+        "trafficNote": "已配 key，近 7 天 0 上报（疑似未埋点）",
+        "baidu": null,
+        "indexNote": "未核验（百度验证码拦截）",
+        "libraryCount": null,
+        "libraryWarn": null,
+        "libraryAvgScore": null,
+        "libraryDrift": ""
+      },
+      {
+        "domain": "huaqingip.com",
+        "owner": "self",
+        "grade": "B1",
+        "gradeLabel": "Wave1 英文样板",
+        "priority": "P1",
+        "status": "ok",
+        "statusLabel": "Wave1 · 英文站待升级",
+        "title": "huaqingip.com",
+        "tagline": "Huaqing IP · China Trademark Desk for Overseas IP",
+        "stack": "GitHub Pages 静态",
+        "server": "GitHub Pages",
+        "dns": "Cloudflare / DNSPod",
+        "wave": "Wave1",
+        "inventory": "72 个 HTML · sitemap 77 URL · 10 篇旧稿均分 66.8（0 通过）",
+        "positioning": "面向海外申请人的中国商标/IP 英文站；现有 10 篇低质旧稿需替换，做英文询盘转化。",
+        "recommendation": "Wave1 英文样板：替换低质旧稿，加 Go 询盘与费用估算；可迁 Cloudflare Pages；到期前续费。",
+        "risks": [
+          "10 篇旧稿均分 66.8，0 通过",
+          "TLS 约 42 天，需盯续期",
+          "自动续费未开（2027-09-15 到期）"
+        ],
+        "tags": [
+          "华青",
+          "海外",
+          "Wave1"
+        ],
+        "expire": "2027-09-15",
+        "daysLeft": 256,
+        "autoRenew": 0,
+        "autoRenewLabel": "未开",
+        "tlsDays": 42,
+        "httpsCode": 200,
+        "humanPv": 0,
+        "humanUv": 0,
+        "trafficNote": "已配 key，近 7 天 0 上报（疑似未埋点）",
+        "baidu": null,
+        "indexNote": "未核验（百度验证码拦截）",
+        "libraryCount": null,
+        "libraryWarn": null,
+        "libraryAvgScore": null,
+        "libraryDrift": ""
+      },
+      {
+        "domain": "nftright.net.cn",
+        "owner": "self",
+        "grade": "C",
+        "gradeLabel": "观察",
+        "priority": "",
+        "status": "warn",
+        "statusLabel": "正常 · 坏图待修",
+        "title": "nftright.net.cn",
+        "tagline": "版宇宙 · 数字作品版权登记与 IP 资产确权",
+        "stack": "WordPress",
+        "server": "94",
+        "dns": "DNSPod",
+        "wave": "观察",
+        "inventory": "9 文 + 1 页 · sitemap 17 URL",
+        "positioning": "数字作品版权确权站；无明确运营计划，维持可访问与基础质量。",
+        "recommendation": "修首页 1 张坏图；没有业务计划前不重建；保留域名为数字版权矩阵占位。",
+        "risks": [
+          "首页存在 1 张坏图",
+          "流量与收录弱"
+        ],
+        "tags": [
+          "数字版权",
+          "观察"
+        ],
+        "expire": "2027-05-25",
+        "daysLeft": 143,
+        "autoRenew": 1,
+        "autoRenewLabel": "已开",
+        "tlsDays": 80,
+        "httpsCode": 200,
+        "humanPv": 0,
+        "humanUv": 0,
+        "trafficNote": "已配 key，近 7 天 0 上报（疑似未埋点）",
+        "baidu": null,
+        "indexNote": "未核验（百度验证码拦截）",
+        "libraryCount": null,
+        "libraryWarn": null,
+        "libraryAvgScore": null,
+        "libraryDrift": ""
+      },
+      {
+        "domain": "quxuefo.com",
+        "owner": "self",
+        "grade": "X",
+        "gradeLabel": "DNS 停放故障",
+        "priority": "P0",
+        "status": "down",
+        "statusLabel": "P0 DNS 故障 · 全站不可用",
+        "title": "quxuefo.com",
+        "tagline": "般若会 · 旧站（已续费但 DNS 停在过期停放）",
+        "stack": "WordPress",
+        "server": "94（当前解析异常）",
+        "dns": "DNSPod（过期 NS）",
+        "wave": "修好归档",
+        "inventory": "旧 12 篇 · 当前 HTTP/HTTPS 均不可访问",
+        "positioning": "旧佛学/般若会内容站；域名已续费到 2027-12-04，但 NS 仍是 expire01/expire02.dnspod.net，A 指向过期页。",
+        "recommendation": "在 DNSPod 改回正常 NS 并指回 94；恢复后只归档，不再投新内容。",
+        "risks": [
+          "已续费但 DNS 过期停放，整站不可用",
+          "若长期停放会损伤域名信任"
+        ],
+        "tags": [
+          "般若会",
+          "故障",
+          "归档"
+        ],
+        "expire": "2027-12-04",
+        "daysLeft": 336,
+        "autoRenew": 1,
+        "autoRenewLabel": "已开",
+        "tlsDays": null,
+        "httpsCode": 0,
+        "humanPv": 0,
+        "humanUv": 0,
+        "trafficNote": "已配 key，近 7 天 0 上报（疑似未埋点）",
+        "baidu": null,
+        "indexNote": "未核验（百度验证码拦截）",
+        "libraryCount": null,
+        "libraryWarn": null,
+        "libraryAvgScore": null,
+        "libraryDrift": ""
+      },
+      {
+        "domain": "shuzibq.com",
+        "owner": "self",
+        "grade": "A",
+        "gradeLabel": "冻结 · 盯证书",
+        "priority": "P0",
+        "status": "p0",
+        "statusLabel": "P0 TLS 仅剩 32 天",
+        "title": "shuzibq.com",
+        "tagline": "数版可信区块链 · 数字版权服务平台",
+        "stack": "WordPress",
+        "server": "122",
+        "dns": "DNSPod",
+        "wave": "冻结",
+        "inventory": "85 文 + 2 页 · sitemap 90 URL",
+        "positioning": "数字版权存证/服务老站，已停止投新内容，但存量流量与品牌背书仍在；必须保持 HTTPS 正常。",
+        "recommendation": "冻结不重建；紧盯 2/3 证书续期，确认 acme 自动续期成功。",
+        "risks": [
+          "TLS 仅剩约 32 天（自有站里最早）",
+          "冻结站缺少维护，证书过期会直接影响访问"
+        ],
+        "tags": [
+          "数字版权",
+          "证书",
+          "冻结"
+        ],
+        "expire": "2027-03-19",
+        "daysLeft": 76,
+        "autoRenew": 1,
+        "autoRenewLabel": "已开",
+        "tlsDays": 32,
+        "httpsCode": 200,
+        "humanPv": 0,
+        "humanUv": 0,
+        "trafficNote": "已配 key，近 7 天 0 上报（疑似未埋点）",
+        "baidu": null,
+        "indexNote": "未核验（百度验证码拦截）",
+        "libraryCount": null,
+        "libraryWarn": null,
+        "libraryAvgScore": null,
+        "libraryDrift": ""
+      },
+      {
+        "domain": "huaqai.com",
+        "owner": "self",
+        "grade": "B2",
+        "gradeLabel": "主品牌重建",
+        "priority": "P1",
+        "status": "warn",
+        "statusLabel": "待续费 · 8 篇库稿未上线",
+        "title": "huaqai.com",
+        "tagline": "华青创新 AI · 企业数字化转型主品牌",
+        "stack": "WordPress",
+        "server": "124",
+        "dns": "Cloudflare",
+        "wave": "Wave2",
+        "inventory": "线上 0 文 + 17 页 · sitemap 22 URL · 库内 8 篇未上线",
+        "positioning": "华青主品牌站，承接 AI 应用/电商 SaaS/小程序/数字化转型；与 huaqai.cn 双开后应以 .com 为唯一主站。",
+        "recommendation": "保留 .com 重建企业站 + Go 线索；旧约 1.1 万条垃圾草稿不要复活；8 稿审后上线；4/8 到期前续费。",
+        "risks": [
+          "内容库 8 篇未上线",
+          "约 1.1 万条历史垃圾草稿（不能整库导入）",
+          "自动续费未开（2027-04-08 到期）"
+        ],
+        "tags": [
+          "华青",
+          "主品牌",
+          "Wave2"
+        ],
+        "expire": "2027-04-08",
+        "daysLeft": 96,
+        "autoRenew": false,
+        "autoRenewLabel": "未开",
+        "tlsDays": 53,
+        "httpsCode": 200,
+        "humanPv": 0,
+        "humanUv": 0,
+        "trafficNote": "已配 key，近 7 天 0 上报（疑似未埋点）",
+        "baidu": null,
+        "indexNote": "未核验（百度验证码拦截）",
+        "libraryCount": 8,
+        "libraryWarn": 0,
+        "libraryAvgScore": 100.0,
+        "libraryDrift": "库内 8 篇，线上尚未上线；另有约 1.1 万垃圾草稿"
+      },
+      {
+        "domain": "jt1991.cn",
+        "owner": "self",
+        "grade": "B1",
+        "gradeLabel": "Wave1 技术 IP",
+        "priority": "",
+        "status": "ok",
+        "statusLabel": "Wave1 · 正常",
+        "title": "jt1991.cn",
+        "tagline": "jt1991 工程笔记 · 架构、排障与性能",
+        "stack": "Astro 静态",
+        "server": "124",
+        "dns": "Cloudflare",
+        "wave": "Wave1",
+        "inventory": "内容库 8 篇 · sitemap 11 URL",
+        "positioning": "技术 IP 站：架构、排障、性能实录；为独立开发者/技术人设引流。",
+        "recommendation": "Wave1 首批定制：独立视觉 + 保留 URL；11/1 到期前续费。",
+        "risks": [
+          "自动续费未开（2027-11-01 到期）",
+          "内容量仍少（8 篇）"
+        ],
+        "tags": [
+          "个人IP",
+          "技术",
+          "Wave1"
+        ],
+        "expire": "2027-11-01",
+        "daysLeft": 303,
+        "autoRenew": false,
+        "autoRenewLabel": "未开",
+        "tlsDays": 55,
+        "httpsCode": 200,
+        "humanPv": 38,
+        "humanUv": 37,
+        "trafficNote": "",
+        "baidu": null,
+        "indexNote": "未核验（百度验证码拦截）",
+        "libraryCount": 8,
+        "libraryWarn": 0,
+        "libraryAvgScore": 99.5,
+        "libraryDrift": ""
+      },
+      {
+        "domain": "jt1991.top",
+        "owner": "self",
+        "grade": "B1",
+        "gradeLabel": "Wave1 企业服务",
+        "priority": "P1",
+        "status": "warn",
+        "statusLabel": "缺 3 篇未上线",
+        "title": "jt1991.top",
+        "tagline": "企业服务笔记 · 公司注册、资质办理与合规实务",
+        "stack": "Astro 静态",
+        "server": "124",
+        "dns": "Cloudflare",
+        "wave": "Wave1",
+        "inventory": "内容库 8 篇 · 线上 sitemap 仅 5 个 URL（缺 3 篇）",
+        "positioning": "企业服务/资质合规内容站，是数字版权与企业服务线索入口；承担未来 Go 线索表单试点。",
+        "recommendation": "把缺的 3 篇部署上线；确认 ph1 子域是否还在用；加 Go 线索表单；保留现有 URL；11/1 到期前续费。",
+        "risks": [
+          "库内 8 篇 vs 线上 5 个 URL，3 篇缺失",
+          "ph1.jt1991.top 注册表称已停但实测 200",
+          "自动续费未开（2027-11-01 到期）"
+        ],
+        "tags": [
+          "企业服务",
+          "Wave1",
+          "线索"
+        ],
+        "expire": "2027-11-01",
+        "daysLeft": 303,
+        "autoRenew": false,
+        "autoRenewLabel": "未开",
+        "tlsDays": 59,
+        "httpsCode": 200,
+        "humanPv": 16,
+        "humanUv": 16,
+        "trafficNote": "",
+        "baidu": null,
+        "indexNote": "未核验（百度验证码拦截）",
+        "libraryCount": 8,
+        "libraryWarn": 0,
+        "libraryAvgScore": 99.5,
+        "libraryDrift": "库内 8 篇，线上 sitemap 仅 5 个 URL（缺 3 篇）"
+      },
+      {
+        "domain": "adinalove.cn",
+        "owner": "self",
+        "grade": "B2",
+        "gradeLabel": "P0 清旧文 · 礼赠获客",
+        "priority": "P0",
+        "status": "p0",
+        "statusLabel": "P0 线上旧文冲突",
+        "title": "adinalove.cn",
+        "tagline": "阿迪娜珠宝礼物 · 婚戒、纪念日礼物与珠宝寓意",
+        "stack": "Astro 静态",
+        "server": "124",
+        "dns": "Cloudflare",
+        "wave": "Wave2",
+        "inventory": "内容库 11 篇 · sitemap 10 URL（含 3 篇旧情感文）",
+        "positioning": "珠宝礼赠获客站（婚戒/纪念日/寓意），向 adina.xin 导流；当前线上仍挂 3 篇旧「亲密关系沟通」文。",
+        "recommendation": "P0：先下线/改 3 篇旧情感文（410 或 301 到珠宝礼物）；保留作礼赠获客，8/29 到期前续费。",
+        "risks": [
+          "3 篇旧亲密关系文与珠宝礼物定位冲突",
+          "自动续费未开（2027-08-29 到期）",
+          "另有 1 处广告法绝对化用语警告"
+        ],
+        "tags": [
+          "珠宝",
+          "礼赠",
+          "旧文冲突"
+        ],
+        "expire": "2027-08-29",
+        "daysLeft": 239,
+        "autoRenew": false,
+        "autoRenewLabel": "未开",
+        "tlsDays": 55,
+        "httpsCode": 200,
+        "humanPv": 50,
+        "humanUv": 50,
+        "trafficNote": "",
+        "baidu": null,
+        "indexNote": "未核验（百度验证码拦截）",
+        "libraryCount": 11,
+        "libraryWarn": 0,
+        "libraryAvgScore": 98.2,
+        "libraryDrift": "库内 11 篇；线上仍挂 3 篇旧亲密关系文"
+      },
+      {
+        "domain": "fangwenhe.cn",
+        "owner": "self",
+        "grade": "B1",
+        "gradeLabel": "Wave1 一人公司 IP",
+        "priority": "P1",
+        "status": "ok",
+        "statusLabel": "Wave1 · 正常",
+        "title": "fangwenhe.cn",
+        "tagline": "一人公司笔记 · 用系统与自动化跑通一个人做生意",
+        "stack": "Astro 静态",
+        "server": "124",
+        "dns": "Cloudflare",
+        "wave": "Wave1",
+        "inventory": "内容库 14 篇 · sitemap 11 URL",
+        "positioning": "一人公司/自动化系统 IP 站；Wave1 需要独立视觉与 Go 订阅/联系表单。",
+        "recommendation": "Wave1 首批定制；3/25 前续费并开自动续费；去真名化；加 Go 订阅/联系表单；保留 URL。",
+        "risks": [
+          "自动续费未开（2027-03-25 到期）",
+          "7 日 46 PV 中 39 为 bot，真人仅 7",
+          "库内 3 处广告法绝对化用语警告"
+        ],
+        "tags": [
+          "个人IP",
+          "一人公司",
+          "Wave1"
+        ],
+        "expire": "2027-03-25",
+        "daysLeft": 82,
+        "autoRenew": false,
+        "autoRenewLabel": "未开",
+        "tlsDays": 55,
+        "httpsCode": 200,
+        "humanPv": 7,
+        "humanUv": 7,
+        "trafficNote": "",
+        "baidu": null,
+        "indexNote": "未核验（百度验证码拦截）",
+        "libraryCount": 14,
+        "libraryWarn": 1,
+        "libraryAvgScore": 97.4,
+        "libraryDrift": ""
+      },
+      {
+        "domain": "jewelsj.com",
+        "owner": "self",
+        "grade": "D",
+        "gradeLabel": "待定去留",
+        "priority": "P1",
+        "status": "decision",
+        "statusLabel": "3/19 前拍板去留",
+        "title": "jewelsj.com",
+        "tagline": "珠宝供应链笔记 · 选品、证书与渠道",
+        "stack": "Astro 静态",
+        "server": "124",
+        "dns": "Cloudflare",
+        "wave": "去留待定",
+        "inventory": "内容库 14 篇 · sitemap 11 URL",
+        "positioning": "B2B 珠宝供应链内容站；与 adina.xin/adinalove.cn 定位区隔不清，询盘弱。",
+        "recommendation": "看近 30 天是否有 B2B 询盘；没有就不续（3/19 到期），有询盘才保留并独立运营；不要先重做。",
+        "risks": [
+          "自动续费未开（2027-03-19 到期）",
+          "7 日真人 PV 19，B2B 询盘弱"
+        ],
+        "tags": [
+          "珠宝",
+          "B2B",
+          "去留待定"
+        ],
+        "expire": "2027-03-19",
+        "daysLeft": 76,
+        "autoRenew": false,
+        "autoRenewLabel": "未开",
+        "tlsDays": 55,
+        "httpsCode": 200,
+        "humanPv": 19,
+        "humanUv": 19,
+        "trafficNote": "",
+        "baidu": null,
+        "indexNote": "未核验（百度验证码拦截）",
+        "libraryCount": 14,
+        "libraryWarn": 1,
+        "libraryAvgScore": 98.3,
+        "libraryDrift": ""
+      },
+      {
+        "domain": "zbaoz.cn",
+        "owner": "self",
+        "grade": "D",
+        "gradeLabel": "P0 清旧文 / 建议并入",
+        "priority": "P0",
+        "status": "p0",
+        "statusLabel": "P0 线上旧文冲突",
+        "title": "zbaoz.cn",
+        "tagline": "发现珠宝 · 珠宝鉴定、挑选与避坑指南",
+        "stack": "Astro 静态",
+        "server": "124",
+        "dns": "Cloudflare",
+        "wave": "并入候选",
+        "inventory": "内容库 12 篇 · sitemap 10 URL（含 3 篇旧资质文）",
+        "positioning": "现品牌为「发现珠宝」，但线上仍挂 3 篇旧「科技企业资质申报」文；建议并入 adina.xin，不再独立养站。",
+        "recommendation": "P0：旧资质文迁 jt1991.top 并 301；清广告法词；并入 adina.xin，3/25 到期前决定不续。",
+        "risks": [
+          "3 篇旧科技资质文与珠宝定位冲突",
+          "出现「国家级」等广告法警告词",
+          "自动续费未开（2027-03-25 到期）"
+        ],
+        "tags": [
+          "珠宝",
+          "旧文冲突",
+          "并入候选"
+        ],
+        "expire": "2027-03-25",
+        "daysLeft": 82,
+        "autoRenew": false,
+        "autoRenewLabel": "未开",
+        "tlsDays": 55,
+        "httpsCode": 200,
+        "humanPv": 27,
+        "humanUv": 27,
+        "trafficNote": "",
+        "baidu": null,
+        "indexNote": "未核验（百度验证码拦截）",
+        "libraryCount": 12,
+        "libraryWarn": 1,
+        "libraryAvgScore": 98.3,
+        "libraryDrift": "库内 12 篇；线上仍挂 3 篇旧资质文"
+      },
+      {
+        "domain": "数字版权.com",
+        "owner": "self",
+        "grade": "D",
+        "gradeLabel": "建议不续",
+        "priority": "P0",
+        "status": "p0",
+        "statusLabel": "P0 35 天后到期",
+        "title": "数字版权.com",
+        "tagline": "数字版权中文 IDN 域 · 静态落地页",
+        "stack": "静态",
+        "server": "122",
+        "dns": "DNSPod",
+        "wave": "不续候选",
+        "inventory": "sitemap 9 URL；无访问统计",
+        "positioning": "数字版权中文域名，与 dcright.cn 主题重复、无访问统计、IDN 对 SEO/传播不友好。",
+        "recommendation": "1/10 前拍板；建议不续（2027-02-06 到期）；如坚持保留则立刻续费仅作落地页。",
+        "risks": [
+          "约 35 天后到期，自动续费待确认",
+          "与 dcright.cn 主题重复，无数据支撑"
+        ],
+        "tags": [
+          "数字版权",
+          "IDN",
+          "不续候选"
+        ],
+        "expire": "2027-02-06",
+        "daysLeft": 35,
+        "autoRenew": 2,
+        "autoRenewLabel": "待确认",
+        "tlsDays": 50,
+        "httpsCode": 200,
+        "humanPv": null,
+        "humanUv": null,
+        "trafficNote": "未接入访问统计",
+        "baidu": null,
+        "indexNote": "未核验（百度验证码拦截）",
+        "libraryCount": null,
+        "libraryWarn": null,
+        "libraryAvgScore": null,
+        "libraryDrift": ""
+      },
+      {
+        "domain": "ayalove.cn",
+        "owner": "self",
+        "grade": "D",
+        "gradeLabel": "301 壳 · 建议不续",
+        "priority": "P1",
+        "status": "decision",
+        "statusLabel": "3/25 到期 · 建议不续",
+        "title": "ayalove.cn",
+        "tagline": "Crush 键盘 301 壳 → crush.360wwww.cn",
+        "stack": "301 跳转壳",
+        "server": "124",
+        "dns": "Cloudflare",
+        "wave": "不续候选",
+        "inventory": "当前 301 到 Crush 落地页",
+        "positioning": "仅作 Crush 键盘的 301 跳转域；Crush 实际落地页在 crush.360wwww.cn。",
+        "recommendation": "除非确认旧外链有价值，否则 3/25 不续；crush.360wwww.cn 不受影响。",
+        "risks": [
+          "自动续费未开（2027-03-25 到期）",
+          "仅为 301 壳，独立价值低"
+        ],
+        "tags": [
+          "Crush",
+          "301",
+          "不续候选"
+        ],
+        "expire": "2027-03-25",
+        "daysLeft": 82,
+        "autoRenew": false,
+        "autoRenewLabel": "未开",
+        "tlsDays": 55,
+        "httpsCode": 200,
+        "humanPv": null,
+        "humanUv": null,
+        "trafficNote": "未接入访问统计",
+        "baidu": null,
+        "indexNote": "未核验（百度验证码拦截）",
+        "libraryCount": null,
+        "libraryWarn": null,
+        "libraryAvgScore": null,
+        "libraryDrift": ""
+      },
+      {
+        "domain": "dcopyright.cn",
+        "owner": "self",
+        "grade": "X",
+        "gradeLabel": "备案拦截",
+        "priority": "",
+        "status": "blocked",
+        "statusLabel": "腾讯备案拦截 · 建议不续",
+        "title": "dcopyright.cn",
+        "tagline": "无站（A 记录指向 124，被腾讯备案拦截）",
+        "stack": "无站",
+        "server": "124（未建站）",
+        "dns": "DNSPod",
+        "wave": "不续候选",
+        "inventory": "无站点、无内容",
+        "positioning": "已被腾讯备案拦截，无法作为正常站点使用；保留价值低。",
+        "recommendation": "不续（2027-11-28 到期）；确认自动续费『待确认』状态，别误扣。",
+        "risks": [
+          "腾讯备案拦截，无站",
+          "自动续费待确认"
+        ],
+        "tags": [
+          "数字版权",
+          "备案拦截",
+          "不续候选"
+        ],
+        "expire": "2027-11-28",
+        "daysLeft": 330,
+        "autoRenew": 2,
+        "autoRenewLabel": "待确认",
+        "tlsDays": null,
+        "httpsCode": 0,
+        "humanPv": null,
+        "humanUv": null,
+        "trafficNote": "未接入访问统计",
+        "baidu": null,
+        "indexNote": "未核验（百度验证码拦截）",
+        "libraryCount": null,
+        "libraryWarn": null,
+        "libraryAvgScore": null,
+        "libraryDrift": ""
+      },
+      {
+        "domain": "nftright.com.cn",
+        "owner": "self",
+        "grade": "X",
+        "gradeLabel": "备案拦截",
+        "priority": "",
+        "status": "blocked",
+        "statusLabel": "腾讯备案拦截 · 建议不续",
+        "title": "nftright.com.cn",
+        "tagline": "无站（A 记录指向 124，被腾讯备案拦截）",
+        "stack": "无站",
+        "server": "124（未建站）",
+        "dns": "DP",
+        "wave": "不续候选",
+        "inventory": "无站点、无内容",
+        "positioning": "已被腾讯备案拦截；同品牌已有 nftright.net.cn 正常运行，本域无需保留。",
+        "recommendation": "不续（2027-05-25 到期），保留 nftright.net.cn 即可。",
+        "risks": [
+          "腾讯备案拦截，无站",
+          "同品牌已有 .net.cn 在用"
+        ],
+        "tags": [
+          "数字版权",
+          "备案拦截",
+          "不续候选"
+        ],
+        "expire": "2027-05-25",
+        "daysLeft": 143,
+        "autoRenew": false,
+        "autoRenewLabel": "未开",
+        "tlsDays": null,
+        "httpsCode": 0,
+        "humanPv": null,
+        "humanUv": null,
+        "trafficNote": "未接入访问统计",
+        "baidu": null,
+        "indexNote": "未核验（百度验证码拦截）",
+        "libraryCount": null,
+        "libraryWarn": null,
+        "libraryAvgScore": null,
+        "libraryDrift": ""
+      },
+      {
+        "domain": "cfqikan.com",
+        "owner": "client",
+        "grade": "客户",
+        "gradeLabel": "客户代管 · 只报告",
+        "priority": "P1",
+        "status": "client",
+        "statusLabel": "客户证书已过期",
+        "title": "cfqikan.com",
+        "tagline": "期刊网（客户代管 · 只报告，不代操作）",
+        "stack": "客户站（未知）",
+        "server": "115.159.84.245（客户）",
+        "dns": "未知",
+        "wave": "客户",
+        "inventory": "站体在客户服务器；到期 2027-06-23",
+        "positioning": "客户代管域名，不属于自有站矩阵；平台不能替客户改动站点或 DNS。",
+        "recommendation": "只报告：TLS 已于 2026-12-21 过期，及时通知客户处理；不要代操作，也不要纳入自动发布。",
+        "risks": [
+          "TLS 已于 2026-12-21 过期",
+          "客户域，误操作有责任风险",
+          "自动续费未开（2027-06-23 到期）"
+        ],
+        "tags": [
+          "客户",
+          "只读",
+          "证书过期"
+        ],
+        "expire": "2027-06-23",
+        "daysLeft": 172,
+        "autoRenew": 0,
+        "autoRenewLabel": "未开",
+        "tlsDays": null,
+        "httpsCode": 200,
+        "humanPv": null,
+        "humanUv": null,
+        "trafficNote": "未接入访问统计",
+        "baidu": null,
+        "indexNote": "未核验（百度验证码拦截）",
+        "libraryCount": null,
+        "libraryWarn": null,
+        "libraryAvgScore": null,
+        "libraryDrift": ""
+      }
+    ],
+    "contentHub": {
+      "updatedAt": "2027-01-02T12:30:00+08:00",
+      "gateThreshold": 85,
+      "summary": {
+        "total": 10,
+        "passed": 9,
+        "warn": 0,
+        "blocked": 1,
+        "variants": 11,
+        "duplicateBlocks": 1,
+        "siteLibraryTotal": 95,
+        "siteLibrarySites": 10,
+        "siteLibraryPassed": 92,
+        "siteLibraryWarn": 3
+      },
+      "works": [
+        {
+          "id": "W-2027-001",
+          "title": "我用AI把重复表格自动化：完整流程与3个踩坑",
+          "pillar": "AI 工作流与工具实测",
+          "owner": "B站 · UP主",
+          "sourceType": "newmedia",
+          "status": "scheduled",
+          "statusLabel": "已排期",
+          "qualityScore": 96,
+          "gate": "pass",
+          "gateLabel": "通过",
+          "gateNote": "闸门放行；标题/正文与历史作品无高度重复。",
+          "dedup": "pass",
+          "dedupLabel": "跨平台已改写",
+          "dedupNote": "B站专栏与搜狐号同一母题，但标题、开头和场景不同，不是同文照搬。",
+          "updatedAt": "2026-12-30T09:07:29+08:00",
+          "masterTitle": "我用AI把重复表格自动化：完整流程与3个踩坑",
+          "masterBody": "# 我用AI把重复表格自动化：完整流程与3个踩坑\n\n每隔几天，我都要把几张结构差不多的表格合在一起：一张导出订单，一张记录回款，还有一张是手动维护的备注。粘贴来粘贴去，最怕的不是慢，而是辛辛苦苦合完，行数和金额对不上，只能从头再来。后来我试着让 AI 帮我写一套自动化脚本，前后改了几轮，才明白一件事：AI 很适合写整理代码，但前提是你先把它要处理的数据流程说清楚。下面把我的实际流程和踩过的三个坑完整写下来。\n\n## 一、先说结论：别用一句「帮我合并表格」开干\n\n直接跟 AI 说「帮我把这几张表合并去重」，通常能拿到一段能跑的代码，但只要你给的表格里有一点空格、空值、日期格式不同，或者两张表的主键有重复，结果就会悄悄出错。不是 AI 写不出代码，而是「合并表格」这四个字太模糊：哪张表是主表？靠哪一列匹配？重复时保留哪条？金额要不要汇总？这些业务决定，AI 没法替你拍板。\n\n所以我后来固定成两句话：先让 AI 帮我拆流程，再让它按流程写代码。数据流一般是：备份原表 → 清理格式 → 统一字段 → 按主键匹配 → 汇总输出 → 对账验收。每一步都有明确的输入和输出，出问题时也能定位到是哪一步。\n\n## 二、我的 5 步流程\n\n1. **备份并脱敏**：原始文件只读，另存一份工作副本；姓名、手机号、客户全称先替换成代号，处理完再回填。\n2. **做一次表体检**：先打印每张表的行数、列名、数据类型、主键空值和重复值，不急着写业务逻辑。\n3. **写字段映射表**：把两张表的同义字段列在一起，写清楚单位、日期口径和匹配键；没有把握的字段先标「待确认」。\n4. **分步执行**：清洗、去重、匹配、汇总分开跑，每一步保存一份中间结果；每一步都记录处理前后的行数。\n5. **对账验收**：比较整理前后的总行数和关键金额，随机抽几行回到原始表核对；异常的重复行和空值单独导出，不静默丢掉。\n\n这套流程看起来比「一键合并」啰嗦，但实际跑下来返工少很多。尤其是第 3 步的映射表，写好之后，AI 生成的代码基本不需要大改。\n\n## 三、踩坑1：没给样例，AI 写的规则只覆盖干净数据\n\n第一次让 AI 写清洗函数时，我只贴了列名，没有给真实例子。AI 生成的日期解析只考虑了“12-30”这种格式，结果表里还有“12/30”和带空格的写法，整个脚本一跑就报错。还有金额列，有的带“元”，有的是空值，AI 默认按浮点数处理，空值直接变成空字符串。\n\n后来我固定给它三样东西：前 3 行脱敏样例、每列的预期输出、两个必须通过的断言。例如「订单号不能为空」「清洗后金额列必须是数值类型」。AI 补出了转换逻辑和异常分支，还在函数末尾加了最小测试。让它先写可验证的小函数，比让它一口气写完整脚本更稳。\n\n## 四、踩坑2：合并键有重复，结果直接翻倍\n\n这个问题最隐蔽。有一次订单表里同一个订单号出现了两条，一条是原始记录，另一条是修改后的记录；我直接让 AI 用订单号做合并，结果回款金额被重复匹配，总数翻了一倍。脚本没有报错，如果不是我顺手看了一眼总数，很容易把错误数据交出去。\n\n现在的做法是：合并前先检查匹配键的空值、重复值和前后空格；发现有重复，先按规则保留一条，并把被排除的行导出成「待确认」清单。代码里我也会明确要求「先不要合并，只输出匹配键检查结果」，确认没问题后再执行下一步。对于一对一关系，可以让 AI 在匹配函数里加上唯一性校验，遇到重复直接报出来，而不是继续算。\n\n## 五、踩坑3：只写成功路径，没写失败日志和对账\n\n早期脚本还有一个毛病：遇到空值或者格式不对的行，它直接跳过，既没有提示也没有记录。表面上看脚本跑完了，实际少了几行。AI 默认更愿意写「怎么完成」，不太会主动写「出错了怎么办」。\n\n后来我在提示词里固定要求三件事：所有被跳过的行写入异常清单；每一步输出处理前后行数；最后生成一张对账表，列出总行数差、金额差和重复项。输出文件单独放在一个带日期时间的工作目录里，绝不覆盖原表。这样一来，哪一步丢了一行都能马上看见。\n\n## 六、让 AI 写自动化脚本更稳的三个小习惯\n\n第一，先让它复述方案和验收标准，再写代码；方案没说清楚，不要急着要实现。第二，一次只改一个函数，改完立刻跑样例测试，不要同时改五处。第三，把真实数据和模拟数据分开：涉及客户、金额、联系方式的数据先脱敏，只拿结构和少量样例让 AI 写逻辑。\n\n还有一点，重要报表不要只看程序输出。随机抽几行回到原始表核对，或者拿上个月已经人工确认过的结果做一次对比，往往能发现自动化里想不到的问题。\n\n## 七、写在最后\n\nAI 帮我省下的主要是查语法和写样板代码的时间，真正让这套流程能长期用的，是前面那些看起来琐碎的检查：先看主键是否唯一，先确认字段口径，先写异常清单和对账表。如果你也在处理重复表格，不妨先把流程画出来，再让 AI 一个函数一个函数地帮你实现。你平时被哪种重复表格折磨得最久？评论区可以聊聊。",
+          "tags": [
+            "AI自动化",
+            "表格处理",
+            "跨平台改写"
+          ],
+          "canonicalUrl": "https://www.bilibili.com/read/cv54621889",
+          "adaptationNote": "母题可复用，但必须换标题、换开头、换案例顺序；同平台不能复用这篇原稿。",
+          "variants": [
+            {
+              "platform": "B站",
+              "account": "UP主",
+              "title": "我用AI把重复表格自动化：完整流程与3个踩坑",
+              "status": "scheduled",
+              "statusLabel": "平台已定时 1/01 18:00",
+              "wordCount": 2400,
+              "gate": "pass",
+              "gateLabel": "通过",
+              "dedup": "pass",
+              "dedupLabel": "通过",
+              "note": "专栏图文；封面 16:9",
+              "url": ""
+            },
+            {
+              "platform": "搜狐号",
+              "account": "华青创新",
+              "title": "把重复表格交给AI前，先做这3个字段检查",
+              "status": "scheduled",
+              "statusLabel": "平台已定时 1/02 09:30",
+              "wordCount": 1800,
+              "gate": "pass",
+              "gateLabel": "通过",
+              "dedup": "pass",
+              "dedupLabel": "已改写",
+              "note": "改用财经/决策视角，文末抛讨论问题",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "id": "W-2027-002",
+          "title": "AI写会议纪要别直接发群里：先做这3步脱敏",
+          "pillar": "AI 工作流与工具实测",
+          "owner": "百家号 · AI科技前沿",
+          "sourceType": "newmedia",
+          "status": "scheduled",
+          "statusLabel": "已排期",
+          "qualityScore": 96,
+          "gate": "pass",
+          "gateLabel": "通过",
+          "gateNote": "闸门放行；标题 18–32 字、正文 1800–2500 字均符合百家号要求。",
+          "dedup": "pass",
+          "dedupLabel": "查重通过",
+          "dedupNote": "与同账号历史库无重复标题，正文 Jaccard 低于阈值。",
+          "updatedAt": "2026-12-30T08:53:36+08:00",
+          "masterTitle": "AI写会议纪要别直接发群里：先做这3步脱敏",
+          "masterBody": "很多人开完会，第一件事是把录音转成文字，丢给 AI：「整理成会议纪要发群里。」几分钟后拿到一份条理清楚的纪要，顺手就发出去了。等回过神来才发现，里面写着客户全名、报价数字、某位同事的手机号，甚至还有尚未公开的调整计划。会议纪要要解决的是「谁在什么时间前做什么」，不是把会上说的每句话原样扩散。尤其是用 AI 整理时，先脱敏、再生成、最后核对，顺序不能反。\n\n## 一、直接让 AI 整理会议内容，风险出在哪\n会议记录里通常同时混着四类信息：结论和待办、讨论过程、敏感细节、闲聊。AI 很擅长把口语转成通顺的文字，但它不会自动判断哪些内容适合发到哪个群。你把完整转写贴进去，它可能把人名、金额、客户名称原样保留，也可能在总结时把本来只是「随口一提」的猜测写成确定结论。\n\n更现实的问题是权限。原始录音或转写稿通常只该留在参会人范围内；发到全员群或跨部门群的纪要，只需要保留结论、责任人、时间节点和待确认事项。把完整内容交给外部 AI 工具，还多了数据被服务商留存的风险；涉及未公开合同、财务数据、客户隐私的，应先按单位规定确认能否上传。\n\n## 二、第一步：喂给 AI 之前，先删掉三类硬信息\n先做一次「硬脱敏」，把一眼就能识别个人和交易的信息替换成代号：一是个人身份信息，包括姓名、手机号、社交账号、邮箱、身份证号、家庭住址；二是客户与交易信息，包括客户全称、联系人、合同金额、报价、账号；三是未公开的内部信息，包括项目代号、组织调整、人事安排、尚未发布的产品计划。\n\n替换不是简单删掉。可以先用统一代号：张总写成「负责人A」，客户乙写成「客户B」，具体金额写成「金额待确认」，涉及日期保留相对节点，如「周三前」。同一份替换表只留在本地、会议组织者手里，后面核对和回填时要用；不要把替换表一起发给 AI。对于必须保留的数字，可以先发区间或比例，等整理完成后再由人工从原记录回填。\n\n## 三、第二步：只让 AI 输出「决策版」纪要\n脱敏后，不要把零散转写原样丢过去，而是明确告诉它只保留四类信息：结论、负责人代号、截止时间、待确认问题。可以直接用这个模板：\n\n「请把以下会议内容整理成决策版纪要，只输出四部分：1. 已达成的结论；2. 待办事项（事项、负责人代号、截止时间）；3. 尚未达成一致或需要补充的信息；4. 风险与依赖。不要复述讨论过程，不要补全未提及的人名、数字或日期；原文没说的写『未说明』。」\n\n模板里三句限制很关键：「只输出四部分」避免它把闲聊也写进去；「不要补全」防止它把话说圆；「原文没说的写未说明」让缺口露出来，方便人工追问。如果同一场会分了几个议题，按议题分别生成，再合并成一页，比一次塞进整段转写更清楚。\n\n## 四、第三步：发群前做一次反向脱敏核对\nAI 整理完不等于可以发。把成稿复制到本地，按五个关键词逐项检查：姓名、手机号或邮箱、客户名、金额、项目代号。重点看两类残留：一是 AI 在润色时把代号又换回了原文里的称呼，二是上下文里还藏着可以反推出身份的信息，例如「负责华东区渠道的那位经理」即使不写名字也可能指向具体的人。\n\n核对时最好把原转写和成稿并排看：每一条结论能否在原文找到依据；每个待办是否都有负责人和截止时间；有没有把「讨论中」写成「已决定」。如果成稿要发多个范围，准备两个版本：管理层版保留必要的金额和风险，执行群版只留任务和节点；对外或跨部门版本再删一层客户和内部代号。涉及尚未确认的信息，明确标注「待确认」并写清由谁确认，不要让它在转发中变成既定事实。\n\n## 五、三个常见误区\n误区一，只改人名不改上下文。有些团队里只有一个人负责某条产品线，即使把名字换成「产品A」，熟悉内情的人仍能对上号；这种情况需要把相关描述再抽象一层，或者缩小发放范围。\n\n误区二，把原始录音或整段转写直接上传到公共 AI 工具。整理前先问清楚单位有没有批准的工具和存储方式；能用内部部署或脱敏文本，就不用原始录音。如果单位没有批准任何外部工具，就用本地文档模板整理，或者只让 AI 处理完全去掉身份与交易信息的框架内容；工具选择听信息安全负责人的，不要自己图方便。\n\n误区三，把 AI 纪要直接当会议决议。纪要里的结论和待办要向参会人确认一次，尤其是负责人和截止时间；AI 负责整理文字，不负责替与会人做承诺。\n\n## 六、一套团队可直接执行的流程\n会前说明本次是否录音、纪要将发到哪个范围；会中只抓结论、责任人、时间和待定项，讨论过程另行记录；会后由组织者在本地完成代号替换，把脱敏文本交给批准的 AI 工具整理；成稿回填必要的受控信息后，按范围分发两个版本；原始转写和替换表设置访问权限并定期清理。流程固定下来后，每个人都知道哪一步该由谁做，既不耽误效率，也不靠个人临场判断。纪要有疑问时，先把问题汇总给会议组织者，由其确认后再更新版本号，避免多个版本同时流传。\n\n## 七、结语：让该知道的人知道，不把所有细节扩散\nAI 可以把一小时的讨论压缩成半页纪要，但发出去之前，先问自己一句：这条信息，看到的人真的需要知道吗？把硬信息删掉、把决策项留下、把不确定标出来，再用范围合适的版本分发。脱敏不是不信任工具，而是给信息分层；纪要写得克制，执行反而更清楚。",
+          "tags": [
+            "AI办公",
+            "会议纪要",
+            "脱敏"
+          ],
+          "canonicalUrl": "",
+          "adaptationNote": "可改写成知乎回答或公众号长文，但必须重写开头与论证，不能复制原段。",
+          "variants": [
+            {
+              "platform": "百家号",
+              "account": "AI科技前沿",
+              "title": "AI写会议纪要别直接发群里：先做这3步脱敏",
+              "status": "scheduled",
+              "statusLabel": "平台已定时 1/01 21:00",
+              "wordCount": 2000,
+              "gate": "pass",
+              "gateLabel": "通过",
+              "dedup": "pass",
+              "dedupLabel": "通过",
+              "note": "已关闭自动文字成片，AI 声明如实勾选",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "id": "W-2027-003",
+          "title": "一人公司赚钱的3笔账：获客、交付、复购，先补哪一笔",
+          "pillar": "一人公司 / 数字生意",
+          "owner": "头条号 · 有感",
+          "sourceType": "newmedia",
+          "status": "blocked",
+          "statusLabel": "打回重写",
+          "qualityScore": 86,
+          "gate": "block",
+          "gateLabel": "重复拦截",
+          "gateNote": "标题与历史内容完全相同；正文与同账号历史高度重复（Jaccard 100%）。",
+          "dedup": "block",
+          "dedupLabel": "重复拦截",
+          "dedupNote": "检测到同账号历史同名同文；还有 17 个小标题与「2026年」时间锚点 2 条警告。",
+          "updatedAt": "2027-01-02T10:52:31+08:00",
+          "masterTitle": "一人公司赚钱的3笔账：获客、交付、复购，先补哪一笔",
+          "masterBody": "# 一人公司赚钱的3笔账：获客、交付、复购，先补哪一笔\n\n《中国企业家》2026年8月做了一份面向AI原生一人公司创业者等群体的问卷，148份有效样本里，40%的人已经有产品或服务，却没有一个付费客户；60%的人把“获客和销售”列为最大难点。\n\n这说明，卡住一人公司的常常不是AI工具不够强，而是三笔账没算清：客户从哪里来，交付一笔能不能赚钱，做完这一单还有没有下一单。\n\n## 第一笔账：获客账，先算“成交率”不是“曝光量”\n\n同一份问卷里，65%的受访者订单来自老客户或熟人转介绍，50%的订单是一次性项目或定制业务。靠熟人能活过第一单，但很难撑起一家公司。\n\n算获客账，不用先买昂贵的投流。把最近30天接触过的客户列出来，只记4个数：客户从哪来、聊了几位、成交几单、平均一单多少钱。比如“熟人介绍10位、成交2单、每单3000元”，你就能算出这个渠道的真实产出，而不是凭“最近好像挺忙”做判断。\n\n先看三个信号：\n1. 只有熟人渠道在出单：说明你还缺一个陌生客户能找到你的入口。\n2. 咨询不少、成交很少：先查报价、案例和信任证明，别急着加流量。\n3. 成交都靠低价：把低价单的返工时间也记上，再判断是不是在亏时间。\n\n获客目标不要写成“多认识点人”，改成“本月记录3个渠道，每个渠道至少拿到5次真实咨询”。数据少没关系，关键是从今天开始有账可查。\n\n## 第二笔账：交付账，先算“有效时薪”不是“合同额”\n\n问卷里还有一个数字：超过一半的受访者月收入不到1万元；65%的人每月AI支出超过500元，10%的人超过1万元。\n\n合同额看着热闹，不等于赚到钱。一个3000元的项目，如果沟通3小时、制作5小时、返工4小时，一共12小时，扣除AI订阅和素材成本后，有效时薪可能还不如一份普通兼职。这里说的是计算口径，不是行业收入数据。\n\n交付前先问自己3件事：\n1. 这单能不能用一套模板或流程复用？如果每单都从零开始，你卖的就是工时。\n2. 返工通常卡在哪？把“需求确认、过程预览、最终验收”拆开，每一步都让客户确认一次，比最后大改便宜。\n3. 哪些工作不该自己干？会计、法务、设计、剪辑，算清外包成本和自己的时间成本，再决定留不留。\n\n每单结束后记一张交付表：实际工时、返工次数、AI成本、客户修改点。连记5单，你就能看出哪类客户最耗人、哪类项目最值得涨价。不要用“我感觉很累”代替数字。\n\n## 第三笔账：复购账，先算“90天回款”不是“好友数量”\n\n很多一人公司不是不会做交付，而是每做完一单就归零，又得重新找客户。问卷中50%的订单是一次性项目或定制业务，这意味着一部分收入天然缺少复购；如果不主动设计下一步，获客会永远处在救火状态。\n\n复购账可以这样算：交付完成后90天内，客户有没有再买一次、介绍了新客户，或者买了你升级后的服务。三个都没有，这一单只算“一次性收入”，不能算“留住了一个客户”。\n\n想把复购做出来，不用先做复杂产品，先补三个动作：\n1. 在交付验收时，和客户确认“下一个最想解决的问题”，这是需求确认，别硬推。\n2. 准备一个低门槛的下一步：一次复盘、一份检查清单、一个月的维护，价格和交付边界提前写清楚。\n3. 交付后第7天和第30天各回访一次，只问使用情况和一个具体问题，不发群发广告。\n\n对一人公司来说，最值钱的不是微信里有多少好友，而是过去12个月有多少客户愿意第二次付钱。\n\n## 把三笔账放进一张周报\n\n不用做复杂财务系统，每周留30分钟记三个格子就够：\n\n1. 获客账：记新咨询数、成交数、渠道来源，算出每个渠道的成交率。\n2. 交付账：记实际工时、返工次数、AI成本，算出有效时薪。\n3. 复购账：记复购客户数、转介绍数，判断客户资产有没有增加。\n\n没有数字的格子，就是下周要补的课。连续记4周再调整方向，不要记两天没起色就换赛道。\n\n## 先补哪一笔，看你现在卡在哪\n\n有产品、没人买，先补获客账；有订单、忙到没时间，先补交付账；交付不错、每月又从零开始，先补复购账。三笔账不用同时用力，一次只修最短的那块板。\n\n还要提醒一句：复旦大学《2026一人公司洞察报告》提到，全国一人有限责任公司已超过1600万家，占企业总数约27%，但这个口径里很多是小微主体，并不等于每家都能赚钱；《中国企业家》的问卷也只有148份，反映的是一批AI原生创业者的处境，不是所有人的收入预测。把数据当镜子，不要当承诺。\n\nAI可以帮你写文案、做图、写代码，却不会自动替你带来客户，也不会自动让客户复购。先算清这三笔账，再决定买什么工具、学什么技能、接什么单。\n\n你现在最卡的是哪一笔账：获客、交付，还是复购？如果方便，说说你的行业和一个具体数字，评论区一起拆。\n\n资料来源：《中国企业家》2026年8月面向AI原生一人公司创业者等群体的问卷（有效问卷148份，2026年9月公开报道）；复旦大学《2026一人公司洞察报告》（2026年12月公开报道）。文中“3000元项目、12小时”等为说明计算方法的假设示例，不是实际收入承诺。",
+          "tags": [
+            "头条号",
+            "查重拦截",
+            "待重写"
+          ],
+          "canonicalUrl": "",
+          "adaptationNote": "这篇只能重写，不能改几个词绕过；重写后再走一遍同平台查重。",
+          "variants": [
+            {
+              "platform": "头条号",
+              "account": "有感",
+              "title": "一人公司赚钱的3笔账：获客、交付、复购，先补哪一笔",
+              "status": "blocked",
+              "statusLabel": "闸门拦截 · 禁止发布",
+              "wordCount": 1657,
+              "gate": "block",
+              "gateLabel": "拦截",
+              "dedup": "block",
+              "dedupLabel": "100% 重复",
+              "note": "与历史 20270102104901 同名同文",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "id": "W-2027-004",
+          "title": "普通人怎样使用AI赚钱？先分清三种钱：省时间、接订单、卖产品",
+          "pillar": "AI 与个体机会",
+          "owner": "知乎 · 阳光",
+          "sourceType": "newmedia",
+          "status": "published",
+          "statusLabel": "已发布",
+          "qualityScore": 100,
+          "gate": "pass",
+          "gateLabel": "通过",
+          "gateNote": "闸门满分；回答在问题页可见，管理页显示已发布。",
+          "dedup": "pass",
+          "dedupLabel": "查重通过",
+          "dedupNote": "与历史回答无高度重复；发布后页面回查通过。",
+          "updatedAt": "2027-01-01T14:15:00+08:00",
+          "masterTitle": "普通人怎样使用AI赚钱？先分清三种钱：省时间、接订单、卖产品",
+          "masterBody": "先说结论：普通人用 AI 赚钱，别一上来就想着“做个工具卖钱”。先分清三种钱——省时间、接订单、卖产品；门槛、客户和失败点完全不同。选错了方向，学再多工具也难落地。\n\n先划个边界：AI 本身不直接发工资，它放大的是你原本就会的东西。下面只讲起步方法、成本和失败点，不承诺具体收入，赚多少取决于行业、渠道和交付能力。\n\n1. 省时间的钱：把省下的时间换成更高的单位价值\n\n适合已经有稳定工作、每周都有重复任务的人：周报、会议纪要、资料整理、表格汇总、文案初稿，都算。\n\n做法不复杂：把自己的日常任务列一遍，挑一个每周重复 3 次以上、结果又容易验收的任务。先记下原来要花多久；再让 AI 做初稿，你来改，最后让它按要求检查一遍。省下来的时间不要马上接新活，先留给自己做两件事：处理更值钱的任务，或者把刚才的流程整理成模板。\n\n这里最容易踩的坑，是“省了 15 分钟，验收花了 40 分钟”。如果拿不准，就记三天账：省下的时间乘以自己的时薪，至少得覆盖工具成本和验收时间，这笔钱才算真的省出来了。\n\n还要注意，省下来的时间本身不会自动变成钱。它只有两个出口：一是提高本职工作的产出，让加薪或承担更值钱的任务更有底气；二是把省出来的时间拿去接单、做产品。否则省下的时间只是被更多杂事填满。\n\n2. 接订单的钱：卖结果，不卖“我会用 AI”\n\n适合已经有一项能交付的技能，也愿意和客户沟通、改稿、验收的人。文案、PPT、表格、会议纪要、小程序或网站、图片处理，都可以做，但不要一开始就接“什么都能做”的单。\n\n先挑一个自己熟悉的细分场景，做 3 个能拿出手的样例。样例要脱敏，不编数据；同时写清楚三件事：交付什么、多久交、改几次。报价时别只算“生成用了多久”，至少要算沟通、制作、返工、验收四块。\n\n举个例子：一单报 300 元，沟通 0.5 小时、制作 1 小时、返工 1.5 小时、验收和售后 1 小时，一共 4 小时，折合每小时 75 元；客户再免费改两轮，时薪就继续往下掉。这个例子不是行情，是提醒你：报价单里要写清修改次数和范围，超出部分怎么算。第一单的目标也不是赚大钱，而是跑通一次交付，留下一个能展示的案例。\n\n3. 卖产品的钱：把重复交付变成模板或小工具\n\n适合已经接过几个相似订单，发现每一步都在重复的人。订单里反复出现的模板、小工具、提示词包、小课、素材包或订阅服务，都可能变成产品。顺序别倒：先卖服务，再记下自己重复做的环节，把其中最费时间的一步做成模板、小工具或小课。先卖给老客户或同圈子的人，等有人重复买、愿意转介绍，再考虑公开上架。\n\n最常见的失败点是：先花几个月做产品，再去找用户；或者把一笔一次性收入当成稳定收入。客户买的是结果，不是你有多少工具。\n\n4. 七天最小验证：不用辞职，也别先囤课\n\n第 1–2 天：写下自己已经会的东西，从三种钱里只选一种，再选一个一周内能交付的小结果。\n\n第 3–4 天：做出 3 个样例，找一个真实的人帮你看一眼，重点问“你看得懂吗、会为什么结果付钱”。\n\n第 5 天：写一页报价单，包含交付物、时间、修改次数、验收标准和不包含什么。\n\n第 6–7 天：找 5 个可能用得上的人，只问三个问题：你现在怎么解决？最想解决哪一步？如果我做成某个结果，你愿意多少钱、多久试一次？\n\n没人愿意为结果付费，就换场景；有人问价但嫌贵，就把范围缩小做小包；有人愿意试，就按报价单交付。七天只验证一件事：有没有人愿意为你的结果买单，而不是你的工具好不好看。\n\n最后提醒一句：刷单、搬运、侵权、虚假宣传都别碰，赚快钱的坑通常比机会多。\n\n普通人的顺序是：先用 AI 省时间，把精力腾出来；再接小单，验证有人愿意付钱；最后把接单里重复的部分做成产品。别反过来。你现在最想赚哪一种钱，卡在哪一步？",
+          "tags": [
+            "知乎",
+            "AI赚钱",
+            "回答"
+          ],
+          "canonicalUrl": "https://www.zhihu.com/question/11756568491/answer/2122335057012696077",
+          "adaptationNote": "同一主题若要发头条/公众号，必须换成自己的实测案例并重写标题与结构。",
+          "variants": [
+            {
+              "platform": "知乎",
+              "account": "阳光",
+              "title": "普通人怎样使用AI赚钱？先分清三种钱：省时间、接订单、卖产品",
+              "status": "published",
+              "statusLabel": "已发布 1/01 14:15",
+              "wordCount": 1271,
+              "gate": "pass",
+              "gateLabel": "通过",
+              "dedup": "pass",
+              "dedupLabel": "通过",
+              "note": "回答；无 AI 辅助声明",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "id": "W-2027-005",
+          "title": "现在的Agent太费token了…怎么能省啊？",
+          "pillar": "AI 工作流与工具实测",
+          "owner": "知乎 · 阳光",
+          "sourceType": "newmedia",
+          "status": "published",
+          "statusLabel": "已发布",
+          "qualityScore": 100,
+          "gate": "pass",
+          "gateLabel": "通过",
+          "gateNote": "闸门满分；发布后创作中心已显示发布。",
+          "dedup": "pass",
+          "dedupLabel": "查重通过",
+          "dedupNote": "与历史库无重复；回答开头直接给省 token 的结论与边界。",
+          "updatedAt": "2026-12-31T17:43:00+08:00",
+          "masterTitle": "现在的Agent太费token了…怎么能省啊？",
+          "masterBody": "看到这个 700 万 token，我第一反应不是“该换哪家模型”，而是：这个任务从一开始就没被定义成一个能收口的任务。\n\nAgent 和聊天最不一样的地方，是它每一轮都要把前面的上下文、工具说明、工具返回再读一遍。你让它“看看项目有什么问题”，它就可能把整个仓库翻一遍；你只说“优化一下”，它就会自己给自己加需求。最后账单里最贵的往往不是最后那段回答，而是它在原地打转的那几十轮。\n\n我现在带 Agent 干活，会先管四件事，省钱效果基本也是这个顺序：\n\n1. 先把任务边界写死\n\n别问“帮我看看这个项目哪里有问题”。改成：“只改负责重试的那个函数，让现有测试通过；不要动其他文件；连续两次修复失败就停下来，告诉我卡在哪里。”\n\n一句话里要有：改哪里、验收标准、不能碰什么、什么时候停。边界清楚，Agent 才不需要满仓库乱翻，也不会为了“顺便优化”多跑十几轮。\n\n2. 一个任务，一条会话\n\n不同任务不要在同一条长对话里接着聊。上下文不是免费的历史包袱，每多一轮，前面的内容都要重新算钱。我的做法是：每完成一个阶段，让 Agent 用五行写“改了什么、还剩什么、下一步先读哪两个文件”，然后新开会话，只带这段摘要和相关文件。\n\n别把“自动压缩上下文”当万能。压缩本身也要花 token，而且可能把关键约束压丢，最后用更多轮返工补回来。\n\n3. 给工具和目录减负\n\n把当前任务用不到的 MCP、插件、Skill 先关掉。工具列表不是摆设，每轮都要占输入；有些工具返回一屏幕日志，下一轮又原样带进去，账单就是这么涨的。能限定目录就限定目录；长日志用本地脚本过滤，只把报错行和前后几行贴给模型；批量重命名、格式化、简单替换，直接写脚本，不要每次都让模型现场生成。\n\n4. 模型分层，不要全程旗舰\n\n规划、拆任务、难 bug 用强模型；批量改写、分类、摘要、格式转换用便宜模型；能走缓存走缓存，能用固定脚本就用脚本。不是所有环节都配得上最贵的模型，也不是所有环节都能靠便宜模型硬扛——便宜模型反复返工，往往更贵。\n\n最后算账时，别只看“每百万 token 多少钱”，看“完成一个任务总共花多少钱、返工几次、我人工介入多少分钟”。如果账单降了，但任务没做完、你花了更多时间去收拾，那不叫省，叫把成本转移到了自己身上。\n\n如果只是偶尔用 AI 写两段代码，直接买订阅套餐，省心；如果每天让 Agent 跑长任务，把它当成一个要验收的外包：先给边界，再给工具，再谈模型。顺序反了，700 万 token 只是开始。",
+          "tags": [
+            "知乎",
+            "Agent",
+            "token"
+          ],
+          "canonicalUrl": "https://www.zhihu.com/question/2052860501932110788/answer/2122025136878523237",
+          "adaptationNote": "可作为 B站视频选题的母题，但脚本要重组并用屏录演示，不直接读稿。",
+          "variants": [
+            {
+              "platform": "知乎",
+              "account": "阳光",
+              "title": "现在的Agent太费token了…怎么能省啊？",
+              "status": "published",
+              "statusLabel": "已发布 12/31 17:43",
+              "wordCount": 1051,
+              "gate": "pass",
+              "gateLabel": "通过",
+              "dedup": "pass",
+              "dedupLabel": "通过",
+              "note": "首篇新定位回答",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "id": "W-2027-006",
+          "title": "用AI写完代码想申请软著，先核对这3份材料条件",
+          "pillar": "数字版权与合规",
+          "owner": "知乎 · 阳光",
+          "sourceType": "newmedia",
+          "status": "published",
+          "statusLabel": "已发布",
+          "qualityScore": 94,
+          "gate": "pass",
+          "gateLabel": "通过",
+          "gateNote": "闸门通过；标题与正文查重通过。",
+          "dedup": "pass",
+          "dedupLabel": "查重通过",
+          "dedupNote": "与历史库无重复标题。",
+          "updatedAt": "2026-12-30T09:00:00+08:00",
+          "masterTitle": "用AI写完代码想申请软著，先核对这3份材料条件",
+          "masterBody": "# 用AI写完代码想申请软著，先核对这3份材料条件\n\n常有独立开发者问：自己用AI辅助写了一个桌面小工具，代码前后改了几个月，能不能申请软件著作权？\n\n先把结论放在前面：**能不能申请，关键不在“有没有用AI”，而在你是不是亲自主导了开发，能不能用一套彼此对得上的材料把软件讲清楚。** AI只是工具，和用框架、用开源库一样，真正要审查的是独创性表达和材料一致性。下面按实际准备顺序，把三份核心材料和常见卡点拆开说。\n\n## 一、先判断：你的作品是不是“人主导、有表达”\n\n软著登记审查通常关注两类问题。\n\n一是独创性：软件是不是由开发者独立完成，有没有复制别人的代码或界面。你让AI生成了一段通用排序函数，这段函数本身很可能不算你的独创表达；但如果你确定了整体结构、功能取舍、数据结构、交互流程，再对AI生成的部分做了大量筛选和修改，整体软件仍然可能构成受保护的表达。\n\n二是可识别性：软件有没有清晰的名称、版本号、功能边界和可运行形态。一个只跑过一次、连菜单都没做完的脚本，很难写出合格的说明书，也容易在补正时说不清楚。\n\n所以，先用一句话描述你的软件：它给谁用、解决什么问题、由哪些模块组成。这句话写不出来，通常说明材料条件还不成熟。\n\n## 二、材料1：源代码文档，重点看“像不像一个完整软件”\n\n源代码文档通常按前30页、后30页提交，每页不少于50行；总页数不满60页的要全部提交。真正容易出问题的不是格式，而是内容。\n\n- **去掉无关内容**：自动生成的依赖包、压缩后的第三方库、锁文件不要塞进去，它们既占页数又不能说明你的开发工作。\n- **保留结构信息**：入口文件、核心业务模块、数据模型、界面代码和必要注释要能看出软件的功能结构。\n- **页眉和版本号统一**：页眉一般写软件全称和版本号，必须与申请表、说明书一致。\n- **注意最后页**：不要为了凑页数留大量空白，也不要把代码截断在半行。\n\n如果代码里有大量AI辅助生成的模板代码，建议保留你实际修改过的版本记录；这不是提交时的必需材料，但遇到权属疑问时能帮你说明开发过程。\n\n## 三、材料2：软件说明书，重点是“图和字对得上”\n\n说明书可以写成用户手册或操作手册，核心是让审查人员看懂软件怎么用、有哪些功能。常见结构包括：\n\n1. 软件简介与适用对象；\n2. 运行环境（操作系统、依赖环境、硬件要求）；\n3. 安装或启动步骤；\n4. 主要功能模块和操作流程；\n5. 关键界面截图及说明。\n\n截图里出现的软件名称、菜单、版本号要和申请表一致；不要拿开发工具、终端报错或与申报软件无关的页面充数。功能描述也不要写得太虚，比如只写“智能处理数据”，却看不出输入什么、输出什么、用户点了哪个按钮。\n\n## 四、材料3：申请表与权属材料，日期逻辑要顺\n\n申请表需要填写软件全称、简称（如有）、版本号、开发完成日期、首次发表日期、开发方式、权利取得方式等信息。常见的填写错误有三个：\n\n- **名称和版本号前后不一致**：申请表写“XX助手V1.0”，说明书里写“XX小工具1.0”，代码页眉又是另一个名字。\n- **日期顺序颠倒**：开发完成日期晚于首次发表日期，或者首次发表日期晚于申请日期。\n- **权属信息不清**：个人独立开发、单位职务开发、合作开发、委托开发的材料要求不同；合作或委托开发要准备相应协议，单位申请要准备营业执照，个人申请准备身份证。\n\n另外，用AI工具本身不会改变申请主体，但你要确认代码和素材没有直接复制第三方受版权保护的成果，也要遵守所用开源库的许可证。界面里不要放未授权的商标、字体或图片。\n\n## 五、提交前，用这张清单自查\n\n1. 软件全称、版本号在申请表、说明书、代码页眉三处完全一致；\n2. 开发完成日、首次发表日、申请日三者顺序合理；\n3. 源代码文档按前30页、后30页准备，每页不少于50行，总页数不足60页的全部提交；\n4. 说明书包含运行环境、主要功能、操作步骤和清晰截图；\n5. 代码和界面里没有第三方商标、未授权素材，也没有直接搬用他人的完整项目。\n\nAI写代码降低了开发门槛，但没有降低材料真实、一致的要求。与其反复补正，不如在提交前把这三份材料放在一起核对一遍：代码说明功能，说明书画出操作，申请表把名称和日期串起来。三份材料能互相印证，申请就顺得多。具体提交要求和表格样式，以中国版权保护中心现行规定为准。",
+          "tags": [
+            "知乎",
+            "软著",
+            "数字版权"
+          ],
+          "canonicalUrl": "https://zhuanlan.zhihu.com/p/2121528948031017313",
+          "adaptationNote": "软著主题与小红书 DC-004 同题：小红书需改成 5 图短段落，不能用这篇长文直接搬。",
+          "variants": [
+            {
+              "platform": "知乎",
+              "account": "阳光",
+              "title": "用AI写完代码想申请软著，先核对这3份材料条件",
+              "status": "published",
+              "statusLabel": "已发布 12/30",
+              "wordCount": 2100,
+              "gate": "pass",
+              "gateLabel": "通过",
+              "dedup": "pass",
+              "dedupLabel": "通过",
+              "note": "专栏文章",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "id": "W-2027-007",
+          "title": "AI岗位平均月薪超6万：普通人转行，先补哪3个位置",
+          "pillar": "AI 时代职场",
+          "owner": "头条号 · 有感",
+          "sourceType": "newmedia",
+          "status": "published",
+          "statusLabel": "已发布",
+          "qualityScore": 96,
+          "gate": "pass",
+          "gateLabel": "通过",
+          "gateNote": "闸门通过；声明「头条首发」+「个人观点，仅供参考」。",
+          "dedup": "pass",
+          "dedupLabel": "查重通过",
+          "dedupNote": "标题/正文与历史库无高度重复；2 条时效/小标题提示不阻断。",
+          "updatedAt": "2026-12-31T15:17:00+08:00",
+          "masterTitle": "AI岗位平均月薪超6万：普通人转行，先补哪3个位置",
+          "masterBody": "AI岗位平均月薪超6万：普通人转行，先补哪3个位置\n\n脉脉发布的新经济人才趋势报告里，有一组数字很容易被忽略：统计期内，新经济行业每5个新发岗位，约有2个是AI岗位；AI岗位平均月薪为60691元，比新经济行业整体高出约9000元。\n\n很多人看到“平均月薪超6万”，第一反应是：我是不是也该去学模型？先别急。同一份报告把AI岗位拆成了三层，普通人能进哪一层，比“要不要学AI”更重要。\n\n一、先看三层：不是每个AI岗位都叫算法\n\n报告的口径是1—10月新经济行业新发岗位，AI岗位内部大致分为三类：\n\n1. AI应用开发：占AI岗位的63.1%，是招聘需求的大头，人才供需比1.32。\n2. AI技术底座：占21.4%，人才供需比0.71，是三类里最缺人的一层。\n3. AI业务效能：占15.5%，人才供需比3.09，求职者相对最挤。\n\n供需比可以这样理解：数字越低，岗位越缺人；数字越高，竞争越激烈。技术底座虽然最缺人，但门槛也最高；应用开发岗位最多，对“会把AI接进业务”的人更友好；业务效能岗位少，竞争反而更激烈。\n\n二、第一层：AI应用开发，不只需要算法\n\n报告里还有一个更直接的信号：Agent开发位居热招技术岗榜首，Agent记忆也进入扩招榜前列；在产品、运营、市场、销售、HR五类非技术岗位的AI技能要求里，Agent应用都排进了前三，其中产品和销售岗位排第一。\n\n这说明企业缺的并不只是“会训练模型的人”，还包括能把AI做成流程、工具和结果的人。比如把客服知识库接进问答流程，把销售跟进记录整理成可执行清单，把运营的重复操作做成自动化工作流。\n\n如果你原来做产品、运营、销售或开发，切入这一层更现实的路径是：选一个熟悉的业务环节，做出一个能演示、能验收的小工具或工作流，而不是先背一堆模型名词。\n\n三、第二层：AI业务效能，先在原岗位做出结果\n\nAI业务效能只占15.5%的岗位，供需比达到3.09，说明想直接投这个方向的人不少。对普通人来说，更稳的做法不是辞职去挤这个窄入口，而是在现有岗位里先做出一个可量化的提效案例。\n\n注意“可量化”不是写“效率提升50%”，而是能说清：原来几步、现在几步；原来谁做、现在谁复核；节省的时间用在哪里；出错时怎么回退。没有真实测量，就写“待验证”，不要编数字。\n\n当你手里有一个真实案例，再去看产品、运营、销售等岗位的招聘要求，会发现自己不需要改行做算法，也能把AI变成岗位能力。\n\n四、第三层：AI技术底座，缺人但别盲目冲\n\n技术底座占AI岗位的21.4%，供需比只有0.71，平均薪资也更高，报告里AI科学家/负责人岗位平均月薪约13.5万元。但这些数字背后是数学、工程、算力和大规模系统经验的门槛。\n\n如果你已经有计算机、数据或工程背景，可以评估往里走；如果完全零基础，只因为“缺人”和“工资高”就报培训班，大概率会卡在简历关。先看清门槛，再决定要不要投入，比被平均薪资带着走更稳。\n\n五、普通人最稳的3步\n\n1. 选一个具体流程：从你每天已经在做的事里挑一个，比如销售跟进、客户答疑、周报汇总、简历初筛，不要选“提升公司效率”这种大词。\n2. 做一张前后对照表：记录步骤、耗时、返工次数和人工复核点；只写自己测到的数据，不要拿别人的案例冒充自己的成果。\n3. 带着作品去面试或转岗：准备一个能当场演示的流程，加一页说明“解决什么问题、怎么复核、哪里不适合用”。简历里写清你的动作和结果，比写“熟悉大模型”更有说服力。\n\n还要提醒一句：60691元是AI岗位的平均月薪，会被高薪技术岗拉高，不代表每个AI相关岗位都能拿到这个数；AI岗位招聘增长173.1%，统计的是新经济行业新发岗位，也不是整个就业市场。把它当成方向参考，不要当成收入承诺。\n\n转行AI，最贵的不是工具订阅费，而是把时间花在学一个用不上的东西上。先选位置，再补能力，最后用作品说话。你现在的工作里，最值得交给AI的是哪一步？\n\n资料来源：脉脉《2026年度新经济人才趋势报告》，TechWeb报道；统计口径为新经济行业1—10月新发岗位，样本与定义以原报告为准。",
+          "tags": [
+            "头条号",
+            "AI职场",
+            "已发布"
+          ],
+          "canonicalUrl": "",
+          "adaptationNote": "可改成搜狐号商业观察，但需补来源与讨论问题；禁止标题照搬。",
+          "variants": [
+            {
+              "platform": "头条号",
+              "account": "有感",
+              "title": "AI岗位平均月薪超6万：普通人转行，先补哪3个位置",
+              "status": "published",
+              "statusLabel": "已发布 12/31 15:17",
+              "wordCount": 1700,
+              "gate": "pass",
+              "gateLabel": "通过",
+              "dedup": "pass",
+              "dedupLabel": "通过",
+              "note": "首发 + 个人观点声明",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "id": "W-2027-008",
+          "title": "AI时代，普通人的工作会先被改变哪三件事",
+          "pillar": "AI 时代职场",
+          "owner": "头条号 · 有感",
+          "sourceType": "newmedia",
+          "status": "published",
+          "statusLabel": "已发布",
+          "qualityScore": 95,
+          "gate": "pass",
+          "gateLabel": "通过",
+          "gateNote": "闸门通过；正文 4–6 个小标题、含判断清单。",
+          "dedup": "pass",
+          "dedupLabel": "查重通过",
+          "dedupNote": "与同账号历史无重复标题/正文。",
+          "updatedAt": "2026-12-30T20:59:00+08:00",
+          "masterTitle": "AI时代，普通人的工作会先被改变哪三件事",
+          "masterBody": "很多讨论一谈到 AI，就问“我的岗位会不会消失”。这个问题很重要，但顺序可能反了。真正先发生的，通常不是某个职业突然没了，而是工作里的任务被重新拆开、重新定价、重新组合。\n\n先变化的是“你每天具体在做什么”，然后才是“你的岗位叫什么”。把这件事看明白，普通人准备起来会更有抓手。下面结合常见的职场场景，拆开讲最可能先发生变化的三件事。\n\n一、重复执行类的任务先被接管，交付速度被重设\n\n任何工作都能拆成三类任务：搬运信息、判断取舍、协调推进。AI 最先改变的，通常是第一类——搬运和初加工。\n\n比如把会议录音整理成纪要、把周报素材拼成初稿、把一堆表格清洗去重、把商品资料改成几版文案、把长文压缩成摘要。这些任务的共同点是：输入相对明确，步骤可以描述，结果容易检查。过去它们占掉大量时间，现在可能几分钟就能得到一版草稿。\n\n这会带来一个直接变化：交付速度的标准被重新设定。以前一份初稿交得慢，可以用“仔细打磨”解释；现在同事和客户会默认你更快给出版本。但速度只是表面，更深的变化是，谁能把任务描述清楚、把流程固定下来，谁就能把 AI 用得稳定。\n\n受影响最大的，不是“不会用某个软件”的人，而是任务长期停留在“复制、粘贴、改格式”层面，且没有积累判断经验的人。反过来，如果你能把重复任务整理成清单和模板，再让 AI 承接初稿，你会有时间去做更有价值的检查、沟通和决策。\n\n举个具体的例子：原来做一次竞品资料整理，要先搜资料、摘录、做表、写结论，至少半天；现在可以把资料范围、表头字段和结论格式交代清楚，先得到一版结构化草稿，再用半小时核对来源、补上自己的判断。省下来的时间不是用来摸鱼，而是用来确认哪些数据能用、哪些结论站得住。\n\n二、经验型工作的入口被拉平，新人更快做出“能看的成果”\n\n过去很多行业有明显的经验门槛：会写一份像样的方案、会做一张清楚的表、会剪一条能看的视频，往往需要一两年练习。AI 把这些“入场动作”的门槛拉低了很多，新人可以在短时间内做出形式完整的结果。\n\n这对普通人是机会，但也制造了新的错觉。形式完整不等于质量过关，能写出来不等于知道为什么这样写。一个直白的判断标准是：你能不能在不看原稿的情况下，讲清这份方案为什么这样写。如果讲不清，说明你拿到的是形式，不是能力。当大家都能快速拿出初稿时，真正拉开差距的会是三件事：你是否理解业务背景，你能不能发现问题，你敢不敢对结果负责。\n\n对职场新人来说，最好的策略不是藏着 AI，而是用它更快进入真实任务：主动申请一个小项目，从需求、资料、初稿到修改全过程走一遍，再把过程整理成作品。别人看到的不是“你会用工具”，而是“你能把一件事推进到交付”。\n\n对资深员工来说，价值则从“我会做”转向“我知道什么值得做、哪里容易出错、出了问题怎么补救”。这些判断很难被一句提示词替代，但可以被整理成团队的标准和检查清单，让你的经验放大到更多项目上。\n\n三、岗位边界被打散，“一个人交付完整结果”变得更常见\n\n传统分工里，写文案的不管数据，做数据的不管客户，做执行的不管方案。AI 工具把很多环节压缩之后，小团队会越来越倾向让一个人负责一整段结果：既要想选题，又要写初稿，还要看数据、做复盘。\n\n这不是说专业化不重要，而是“只会一个环节”的风险变高了。比如做运营，如果只会发内容，不会看留存和转化，很难判断自己做的事有没有价值；做行政，如果只会跑流程，不会梳理规则和模板，也很难从重复工作中抽身。\n\n普通人不需要样样精通，但需要有一条完整的交付链。最实用的做法是，围绕自己岗位选一个完整场景，把“输入什么、经过哪些步骤、怎么检查、最终交付什么”跑通一次。你有了完整闭环，才知道 AI 应该在哪个环节帮你，哪里必须自己把关。\n\n比如一个做行政的人，原来只负责收集表格，现在可以顺手把表格模板、常见错误和统计口径整理成一套小流程；做运营的人，原来只负责排期发文，现在可以往前一步看选题、往后一步看数据。多做一步，不是给自己加活，而是让自己离结果更近。\n\n四、哪些任务更稳，哪些任务要尽快调整\n\n可以用三个维度判断自己手里的任务。\n\n第一，看输入输出是否标准。如果每次都是固定字段、固定格式、固定答案，被工具接管的概率更高。第二，看责任和信任是否重要。需要现场沟通、安抚情绪、承担决策后果的工作，仍然离不开人。第三，看是否需要跨部门协调。把不同人的目标拉到一起，处理冲突和优先级，这类工作短期很难自动化。\n\n所以，不必笼统地问“我的行业会不会被 AI 取代”，更有效的问题是：我这周做的事里，哪些可以被写成步骤，哪些需要我判断，哪些需要我承担责任？前一类尽快工具化，中间一类刻意练习，后一类主动承担。你的位置就会越来越稳。\n\n五、普通人可以马上开始的三步准备\n\n第一步，盘点任务。连续记录一周，把自己做的事情按“重复搬运、需要判断、需要协调”分成三列。先别急着买课，先看清楚时间到底花在哪里。\n\n第二步，选一个任务做闭环。优先选重复次数多、结果容易检查、出错代价可控的任务，比如周报、会议纪要、资料简报、表格整理。按“目标、约束、材料、验收”四句话写清需求，让 AI 出初稿，自己检查事实、逻辑和边界，最后把步骤与检查点记下来。\n\n第三步，留下可验证的成果。不是收集多少工具链接，而是留下一个前后对比：同样一项任务，原来要多久，现在要多久，质量有没有下降，哪些地方仍然需要人工确认。记录时不用追求漂亮，几行字就够：今天做了什么任务，哪一步用了 AI，结果是否通过检查，下次要改什么。记录本身就是你的复盘素材。坚持四周，你会拥有一套真正属于自己的工作方法。\n\n六、三个需要避开的误区\n\n把工具当能力：提示词背得再多，不如把一个真实任务做完整。\n把初稿当成品：AI 给的是草稿，事实、逻辑和责任仍要人来把关。\n追求全自动：涉及客户承诺、资金、隐私和合规的环节，保留人工确认更稳妥。\n\nAI 改变工作，往往不是从“换掉一个人”开始，而是从“重新排列任务”开始。看清这个顺序，普通人就不必只在焦虑里打转，而是可以从今天手里的一个具体任务开始，慢慢把自己放到更有价值的位置上。\n\n你目前的工作里，哪一项任务最像“可以被拆成步骤”？欢迎在评论区说说你的场景。",
+          "tags": [
+            "头条号",
+            "AI职场"
+          ],
+          "canonicalUrl": "",
+          "adaptationNote": "可做 B站视频选题，但必须增加实际演示与画面，不要口播原文。",
+          "variants": [
+            {
+              "platform": "头条号",
+              "account": "有感",
+              "title": "AI时代，普通人的工作会先被改变哪三件事",
+              "status": "published",
+              "statusLabel": "已发布 12/30 20:59",
+              "wordCount": 1600,
+              "gate": "pass",
+              "gateLabel": "通过",
+              "dedup": "pass",
+              "dedupLabel": "通过",
+              "note": "审核中 → 已发布",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "id": "W-2027-009",
+          "title": "用AI写周报，加这3句话才像人写的",
+          "pillar": "AI 工作流与工具实测",
+          "owner": "头条号 · 有感",
+          "sourceType": "newmedia",
+          "status": "published",
+          "statusLabel": "已发布",
+          "qualityScore": 95,
+          "gate": "pass",
+          "gateLabel": "通过",
+          "gateNote": "闸门通过；微头条短稿。",
+          "dedup": "pass",
+          "dedupLabel": "查重通过",
+          "dedupNote": "移动端页面可访问。",
+          "updatedAt": "2026-12-30T08:48:00+08:00",
+          "masterTitle": "用AI写周报，加这3句话才像人写的",
+          "masterBody": "很多人把一周做的事丢给AI，出来一段四平八稳的“本周完成XX，下周继续推进XX”，发到群里谁都不想看。问题往往不在文笔，而在你没告诉它哪些话该删、哪些细节必须留。\n\n我会在提示词最后固定加三句：\n\n1. “把‘负责、参与、协助’改成具体动作和结果，形容词全部删掉。”\n2. “至少保留一个能核对的数量或时间节点；我提供的信息里没有就写‘待补充’，不要编。”\n3. “用我平时的口语，句子短一点，不要‘赋能、抓手、闭环’这类词。”\n\n比如原来那句“本周积极推进项目，下周持续跟进”，改完会变成：“本周把报价单里的重复地址合并成3类，发现2条漏填；下周一下午前找财务确认税率，再给客户回邮件。”\n\n事情还是那些事，但别人一眼知道做到哪、卡在哪。周报不是作文，是让同事和领导少问两句。如果领导只想看三行，就让AI把结果放最前面，过程留作附件，别在群里刷屏。下次写周报时，先把这三句话加上试试。",
+          "tags": [
+            "头条号",
+            "AI办公",
+            "周报"
+          ],
+          "canonicalUrl": "https://www.toutiao.com/w/1885960124464332/",
+          "adaptationNote": "可扩成小红书 5 图或知乎回答，但需要补场景、清单和边界，不能直接复制。",
+          "variants": [
+            {
+              "platform": "头条号",
+              "account": "有感",
+              "title": "用AI写周报，加这3句话才像人写的",
+              "status": "published",
+              "statusLabel": "微头条已发布 12/30 08:48",
+              "wordCount": 420,
+              "gate": "pass",
+              "gateLabel": "通过",
+              "dedup": "pass",
+              "dedupLabel": "通过",
+              "note": "微头条",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "id": "W-2027-010",
+          "title": "大厂关停Agent产品：学智能体，别停在“搭一个聊天框”",
+          "pillar": "AI 前沿与个体机会",
+          "owner": "知乎 · 阳光",
+          "sourceType": "newmedia",
+          "status": "draft",
+          "statusLabel": "草稿待定",
+          "qualityScore": 98,
+          "gate": "pass",
+          "gateLabel": "通过",
+          "gateNote": "闸门通过；已保存到知乎草稿箱，尚未公开发布。",
+          "dedup": "pass",
+          "dedupLabel": "查重通过",
+          "dedupNote": "新稿，与历史库无重复。",
+          "updatedAt": "2027-01-01T15:44:20+08:00",
+          "masterTitle": "大厂关停Agent产品：学智能体，别停在“搭一个聊天框”",
+          "masterBody": "# 大厂关停Agent产品：学智能体，别停在“搭一个聊天框”\n\n2026 年底，腾讯元器、QClaw、百度文心智能体平台、阿里云 JVS Claw 相继停服或宣布下线，字节扣子并入 TRAE 体系。\n\n这串名单很容易被读成“Agent 不行了”。我的判断相反：退潮的是通用“搭 Bot”平台，不是把任务做完的智能体能力。对普通人和一人公司来说，真正要学的不是搭一个聊天框，而是把一条具体工作流拆清楚、跑完、验收。\n\n## 一、先看事实：关的是平台，不是需求\n\n据 36 氪 2026 年 12 月 18 日《2026 年，Agent 的死亡名单》，阿里云 JVS Claw 将于 2027 年 1 月 8 日停止新购、2 月 8 日停止续订、3 月 8 日全面停止服务，现有用户迁往 QoderWake；腾讯 QClaw 于 2026 年 12 月 24 日停运，用户数据迁往 WorkBuddy。\n\n更早之前，腾讯元器在 2026 年 11 月 9 日停止服务；百度文心智能体平台在 12 月 31 日停运，原有智能体、插件、工作流和知识库能力被整合到百度一镜；字节扣子在 12 月 11 日更名为 TRAE 轻量版，扣子企业版停止接受新客户，存量套餐按公告退出。\n\n2026 年 7 月 15 日，豆包和千问还下线了部分自建智能体功能。财新当天的报道特别提醒：这里下线的是偏聊天、角色扮演的“智能体”，和能连续调用工具完成任务的 Agent 不是一回事；同一天，《人工智能拟人化互动服务管理暂行办法》开始施行。\n\n把这些动作放在一起看，大厂不是不做 Agent，而是在收缩分散的入口：把能力收回主 App、办公套件、云平台和具体业务系统，不再单独养一个人人都能造 Bot 的平台。\n\n## 二、“聊天框”为什么留不住人\n\n第一个原因很直接：用户不想学搭 Bot，只想要结果。建一个知识库、调一段提示词、拼一个工作流，这些对开发者有趣，对普通人却像在学一门新软件。最后能让人留下来的，是每天早上一打开就处理好的线索表、对完的账、发出去的跟进消息。\n\n第二个原因是中间层容易被模型吃掉。模型的规划、工具调用和代码能力越强，靠低代码拼装出来的通用工作流平台就越尴尬：模型自己会做的事，用户没必要再进一个平台搭一遍。大厂把能力并回主入口，是顺着这个变化做取舍。\n\n第三个原因是合规成本。靠拟人化角色、情感陪伴拉留存的 Bot，监管一收紧，原来的增长手段就失效了。2026 年 7 月豆包、千问收缩自建智能体，正处在《人工智能拟人化互动服务管理暂行办法》施行前后。\n\n第四个原因常被忽略：分发比功能更贵。做出来一个 Agent 不难，难的是有人每天用、愿意付钱。没有具体场景、没有客户数据、没有稳定交付，功能再花哨也只是演示。\n\n但需求并没有消失。据智东西 2026 年 12 月 31 日报道，有赞 CEO 白鸦透露，经营智能体“有赞龙虾”已服务 3 万多家付费商家，累计完成 5000 万次任务。能收钱的不是“万能助手”，而是扎进经营流程、替商家干活的专用智能体。\n\n## 三、普通人该学的是“流程型 Agent”\n\n我把一个能用、能收费的 Agent 拆成三层：\n\n1. 交互层：聊天框、表单或按钮，只是用户下指令的入口。\n2. 执行层：读写文件、查数据库、发消息、调用接口，把步骤真正跑完。\n3. 验收层：明确交付出什么、什么算对、谁来检查、失败后怎么办。\n\n大多数人学智能体，时间都花在第一层：怎么让聊天框更漂亮、提示词更顺。真正拉开差距的是后两层。比如做销售线索，不是问一句“帮我分析客户”，而是每天定时读取线索表、去重、按地区和预算筛选、生成跟进摘要，再把 A 类线索推到表格或消息里。做内容也一样，不是“帮我写十篇”，而是收集问题、查重、列提纲、核对来源、排版、审核、发布、记录数据。\n\n一件事只要有固定输入、重复步骤和可检查的结果，就适合做成专用 Agent。反过来，如果一周只做一次、每次都不一样、错了也没人发现，先别急着自动化。\n\n## 四、筛选专用 Agent 的 5 条标准\n\n1. 一周至少重复 3 次：低频的一次性任务，手工做完更划算。\n2. 输入结构稳定：表格、邮件、文档、网页，每次字段大致相同。\n3. 步骤能说清：控制在 3 到 7 步，每一步都有明确产出。\n4. 结果能验收：少一条数据、错一个金额，人能一眼看出来。\n5. 失败能兜底：权限不足、数据缺失、接口超时都有提示，不把错误结果直接发出去。\n\n## 五、用 2 小时做一个最小练习\n\n1. 写下你过去一周重复做过的 3 件事，标出每件每次花多少分钟。\n2. 选耗时最多的那件，把输入、步骤、输出、验收标准写成一张 A4 流程单。\n3. 先手工加 AI 跑 3 遍，记下每次卡在哪一步、错在哪里。\n4. 只自动化最卡的那一步，跑通 10 次后再考虑加自动触发。\n5. 把流程整理成别人能照着用的模板或小工具，先找 3 个真实用户试用，再谈收费。\n\n这张流程单比十个聊天框更有价值，因为它记录的是你已经验证过的步骤和验收标准。工具会换、模型会换，这套东西还在。\n\n## 六、别把所有东西押在一个平台上\n\n大厂入口可以帮你获客，但客户数据、交付文件、通知渠道和收款链路，要放在自己能控制的地方。腾讯元器停服后，平台上的智能体、知识库、工作流都无法继续使用，这不是个例，而是所有平台的共同风险。\n\n如果只记一件事：学 Agent，优先练任务拆解、工具调用、结果验收和成本核算。这四项换到哪个模型、哪个平台都能用。关停名单还会更新，能把一件事从头到尾跑完并交付结果的人，不会被一份名单淘汰。聊天框只是门口，别把装修当成生意。\n\n参考资料：36 氪《2026 年，Agent 的死亡名单》（2026-12-18）、36 氪《腾讯、字节、阿里的 AI 墓园，越来越挤了》（2026-10-14）、财新《千问、豆包将下线“智能体”功能》（2026-07-04）、腾讯新闻/新京报（2026-12-24）、智东西（2026-12-31）。",
+          "tags": [
+            "知乎",
+            "Agent",
+            "草稿"
+          ],
+          "canonicalUrl": "",
+          "adaptationNote": "如确认发布，可同步拆成 B站视频脚本；跨平台必须重写开头与案例。",
+          "variants": [
+            {
+              "platform": "知乎",
+              "account": "阳光",
+              "title": "大厂关停Agent产品：学智能体，别停在“搭一个聊天框”",
+              "status": "draft",
+              "statusLabel": "草稿箱",
+              "wordCount": 2900,
+              "gate": "pass",
+              "gateLabel": "通过",
+              "dedup": "pass",
+              "dedupLabel": "通过",
+              "note": "已存草稿，等确认是否发布",
+              "url": ""
+            }
+          ]
+        }
+      ],
+      "siteLibraries": [
+        {
+          "domain": "fangwenhe.cn",
+          "total": 14,
+          "pass": 13,
+          "warn": 1,
+          "block": 0,
+          "avgScore": 97.4,
+          "issues": [
+            "posts/fangwenhe.cn/cn/solo-company-cost-structure.md：广告法绝对化用语「最好」（最高级表述；上下文：…的月均收入：不是最好的月份，是最差的…）",
+            "posts/fangwenhe.cn/cn/solo-company-cost-structure.md：广告法绝对化用语「极致」（极限词；上下文：…以为一人公司要「极致省钱」，把固定支…）",
+            "posts/fangwenhe.cn/cn/tech-stack-cuts.md：广告法绝对化用语「100%」（完全性表述；上下文：…8G 的盘吃到 100%。问题不在磁盘，…）"
+          ],
+          "driftNote": ""
+        },
+        {
+          "domain": "jewelsj.com",
+          "total": 14,
+          "pass": 13,
+          "warn": 1,
+          "block": 0,
+          "avgScore": 98.3,
+          "issues": [
+            "posts/jewelsj.com/cn/purity-marks-and-certs.md：广告法绝对化用语「绝对」（绝对化表述；上下文：…益属误导   「绝对」「最」「第一」…）",
+            "posts/jewelsj.com/cn/wholesale-tiers.md：广告法绝对化用语「最优」（最高级表述；上下文：…的阶段，二层才是最优解。 怎么开始谈…）",
+            "posts/jewelsj.com/cn/wholesale-tiers.md：广告法绝对化用语「绝对」（绝对化表述；上下文：…声称「一手货源、绝对最低价」的，都值…）"
+          ],
+          "driftNote": ""
+        },
+        {
+          "domain": "zbaoz.cn",
+          "total": 12,
+          "pass": 11,
+          "warn": 1,
+          "block": 0,
+          "avgScore": 98.3,
+          "issues": [
+            "posts/zbaoz.cn/cn/hnte-hard-requirements.md：广告法绝对化用语「国家级」（等级类极限词；上下文：…利、植物新品种、国家级农作物品种、国家…）",
+            "posts/zbaoz.cn/cn/rejection-reasons.md：广告法绝对化用语「国家级」（等级类极限词；上下文：…利、植物新品种、国家级农作物品种、国家…）"
+          ],
+          "driftNote": "库内 12 篇；线上仍挂 3 篇旧资质文"
+        },
+        {
+          "domain": "adinalove.cn",
+          "total": 11,
+          "pass": 11,
+          "warn": 0,
+          "block": 0,
+          "avgScore": 98.2,
+          "issues": [
+            "posts/adinalove.cn/cn/why-silence-hardens.md：广告法绝对化用语「绝对」（绝对化表述；上下文：…三天，变成「这次绝对不能是我先低头」…）"
+          ],
+          "driftNote": "库内 11 篇；线上仍挂 3 篇旧亲密关系文"
+        },
+        {
+          "domain": "weichatwork.cn",
+          "total": 9,
+          "pass": 9,
+          "warn": 0,
+          "block": 0,
+          "avgScore": 100.0,
+          "issues": [],
+          "driftNote": ""
+        },
+        {
+          "domain": "adina.xin",
+          "total": 8,
+          "pass": 8,
+          "warn": 0,
+          "block": 0,
+          "avgScore": 100.0,
+          "issues": [],
+          "driftNote": "库内 8 篇，线上尚未上线"
+        },
+        {
+          "domain": "huaqai.com",
+          "total": 8,
+          "pass": 8,
+          "warn": 0,
+          "block": 0,
+          "avgScore": 100.0,
+          "issues": [],
+          "driftNote": "库内 8 篇，线上尚未上线；另有约 1.1 万垃圾草稿"
+        },
+        {
+          "domain": "jt1991.cn",
+          "total": 8,
+          "pass": 8,
+          "warn": 0,
+          "block": 0,
+          "avgScore": 99.5,
+          "issues": [],
+          "driftNote": ""
+        },
+        {
+          "domain": "jt1991.top",
+          "total": 8,
+          "pass": 8,
+          "warn": 0,
+          "block": 0,
+          "avgScore": 99.5,
+          "issues": [],
+          "driftNote": "库内 8 篇，线上 sitemap 仅 5 个 URL（缺 3 篇）"
+        },
+        {
+          "domain": "dcopyright.com",
+          "total": 3,
+          "pass": 3,
+          "warn": 0,
+          "block": 0,
+          "avgScore": 100.0,
+          "issues": [],
+          "driftNote": ""
+        }
+      ],
+      "principles": [
+        "统一真源：选题与正文只保留一个母版，所有平台版本都挂在同一 workId 下",
+        "同平台严禁重复：同账号同平台必须重写，查重拦截的稿不许排期",
+        "跨平台必须改写：换标题、换开头、换论证结构，不复制原段、不原样搬运",
+        "质量闸门：≥85 分并过同平台查重才可发；警告可人工确认，拦截不可绕过"
+      ]
+    },
+    "reports": [
+      {
+        "id": "R-SITE-20270102",
+        "title": "站群全景实测",
+        "summary": "25 自有域 / 22 可打开 / 9 项 P0 / 13 个自动续费未开；7 站真人 PV 合计仅 200。",
+        "updatedAt": "2027-01-02",
+        "highlights": [
+          "adina.xin 59 天后到期且自动续费未开，是珠宝线核心主域，P0",
+          "dcright.cn 旧 WP 281 篇 → 当前静态 18 URL，疑似内容断层",
+          "quxuefo.com 已续费但 DNS 停在过期停放；数字版权.com 35 天后到期建议不续",
+          "dcopyright.com 的 14,751 human PV 与扫描特征一致，不计入真实流量"
+        ]
+      },
+      {
+        "id": "R-CONTENT-20270102",
+        "title": "内容质检与查重闸门",
+        "summary": "站群内容库 95 篇 / 10 站（92 通过、3 警告、0 阻断）；新媒体 10 个工单中 1 篇因 100% 重复被拦截。",
+        "updatedAt": "2027-01-02",
+        "highlights": [
+          "头条号《一人公司赚钱的3笔账》标题相同、正文 Jaccard 100%，必须重写",
+          "adinalove.cn 与 zbaoz.cn 线上仍挂旧定位文章，需先清旧文",
+          "adina.xin、huaqai.com 各 8 篇库内文章尚未上线"
+        ]
+      },
+      {
+        "id": "R-PLATFORM-20270102",
+        "title": "新媒体平台矩阵",
+        "summary": "知乎冲刺 Lv4（2004/2500），头条修复期日更，百家号/搜狐/B站自动排期，小红书限流解禁前零动作。",
+        "updatedAt": "2027-01-02",
+        "highlights": [
+          "小红书·数字版权限制至 1/5 17:36，解禁后先手机试发 1 篇观察 48–72 小时",
+          "搜狐号 1/2 09:30、B站 1/1 18:00、百家号 1/1 21:00 定时已到点，待回查",
+          "微信公众号走 Mac mini 既有流程，不在 A 机调度；快手未登录先不排期"
+        ]
+      }
+    ]
+  }
 }
